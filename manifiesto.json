@@ -1,0 +1,2391 @@
+{
+  "formato": 1,
+  "producto": "Guardian Estudio",
+  "canal": "estable",
+  "version": "0.1.0",
+  "numero": 1,
+  "publicado": "2026-12-02T21:43:35.754Z",
+  "vence": "2027-03-02T21:43:35.754Z",
+  "retiradas": [],
+  "paquete": {
+    "archivo": "oficina-0.1.0.tar.gz",
+    "bytes": 4776213,
+    "sha256": "4441933a92105323e3b6d78bacb886d9468d9e918e82e670b34504e76c44c650"
+  },
+  "archivos": {
+    "CREDITOS.md": {
+      "sha256": "0da58c35ea232197cc8e9e4467bd8b4c2b650760e8583374c61b5ee1c5700182",
+      "bytes": 11153
+    },
+    "LICENCIA.md": {
+      "sha256": "58f79d40f3109d4bdc75eefb37708cfedb8cf572f949eed386f9f528daf5cd8d",
+      "bytes": 4635
+    },
+    "PRIVACIDAD.md": {
+      "sha256": "ae3a6ddc8db412eba9d24eb459805365da8b30bc68813cba50a05119c183cf95",
+      "bytes": 13613
+    },
+    "arranque/arranque.mjs": {
+      "sha256": "da6f4afe60e1a586e0a42e88551e18098243b317565d0b8aee1fc36ac87ac7fc",
+      "bytes": 18663
+    },
+    "arranque/hacer.mjs": {
+      "sha256": "eabc9ea68dc65c4218cb45b123d1ad3df8788b172e7b7a288dc6ccdfe482085e",
+      "bytes": 705
+    },
+    "cuentas/almacen.mjs": {
+      "sha256": "0c1dacb8754d681f2577bf4e51869c7b033e98ce1bacfe6562638205beba1173",
+      "bytes": 32183
+    },
+    "cuentas/archivo-google.mjs": {
+      "sha256": "e6c5e69368867cdb0416ac647479f4cd713a9c48005fdbc983bdf105775d6e08",
+      "bytes": 14562
+    },
+    "cuentas/autorizacion.mjs": {
+      "sha256": "cae484b6cb132376ff42f8e035f02185663c080cd222d336657cf9409c3f0a44",
+      "bytes": 17078
+    },
+    "cuentas/autorizar.mjs": {
+      "sha256": "a9f44368456a0b344ff331607b0a7bd931cb642a6586f73621e7351b91d2ee5c",
+      "bytes": 8931
+    },
+    "cuentas/bitacora.mjs": {
+      "sha256": "09f840acf309d48f425700ea68cd6806c129ad622fe856a708dd913435197451",
+      "bytes": 15977
+    },
+    "cuentas/borrar-youtube.mjs": {
+      "sha256": "a80174f1c9b7db499955f88430f8ca17c57dca1f0f3ba7c17beb6a8373277995",
+      "bytes": 19631
+    },
+    "cuentas/comentarios.mjs": {
+      "sha256": "be301ae675661fdca13d536cd810811dd071f979924ebb2a72ce6a486916dddd",
+      "bytes": 86890
+    },
+    "cuentas/conexiones.mjs": {
+      "sha256": "82cbd9cd9fad52ede976759185dd32d17f4fd9f4b93172a38a54c1698cc03929",
+      "bytes": 34784
+    },
+    "cuentas/convertir.mjs": {
+      "sha256": "da47cd7f091a02a12069a2fe093a7e9fe438f06d5ec41775199d7bcf30600aa6",
+      "bytes": 23709
+    },
+    "cuentas/desconectar.mjs": {
+      "sha256": "6a2e2d2e7dfa96317fcf2bb33a1f9d65c61b6622b47d9a39fe0e73ebc27081be",
+      "bytes": 19339
+    },
+    "cuentas/falta.mjs": {
+      "sha256": "c5f6c7cdea1ac2c75bae2945a3055c5d5cfce80955eece987f93e7033acec45b",
+      "bytes": 20196
+    },
+    "cuentas/formas.mjs": {
+      "sha256": "bafa9d032d31d3e296887e6eb9e3f3e915f6d24915ee726690239a658973292b",
+      "bytes": 11854
+    },
+    "cuentas/guardia.mjs": {
+      "sha256": "0166eebcfa01fb60145dae03165c98ea997edd34bca91da476e4be108ebd2fb0",
+      "bytes": 27660
+    },
+    "cuentas/guias.mjs": {
+      "sha256": "5b8af33d4b849e3baf0f515e23522596367bcfb1af56a195ce924d1fb6da60e5",
+      "bytes": 34541
+    },
+    "cuentas/guias/instagram.json": {
+      "sha256": "a6ab2bef0083ae1be661b3080ffc4b1c6d1acf2938653a0f0278d0d17bbd41c9",
+      "bytes": 17343
+    },
+    "cuentas/guias/tiktok.json": {
+      "sha256": "d245b4c4622d3782fe4e0180c28e41299f89d91e34d2fcd93d8b9330a0f41466",
+      "bytes": 4005
+    },
+    "cuentas/guias/youtube.json": {
+      "sha256": "e690767fc43db6bf7233ea3b9a9975e36aec29a74142fac7418dcb9c87a7ac15",
+      "bytes": 13827
+    },
+    "cuentas/lector.mjs": {
+      "sha256": "ca77b5b5e23a579aad6065b9ac975afcb94dd535a52385a57685f10985ffb2c1",
+      "bytes": 44853
+    },
+    "cuentas/marcas.mjs": {
+      "sha256": "f20398799223ee57df4cbf0cf9e58a43471d8d979920bed4748aa32e3d493fba",
+      "bytes": 10055
+    },
+    "cuentas/orden.mjs": {
+      "sha256": "12bb82aba37985f2106546a166328419f8499fa41262ed7552ae51c565366d85",
+      "bytes": 24790
+    },
+    "cuentas/ordenes.json": {
+      "sha256": "368a41cd3e10b64a60fca813c6c19c12b7917e7f5cf2b897e387a8cf4e904111",
+      "bytes": 803
+    },
+    "cuentas/pagina.mjs": {
+      "sha256": "ab4f3d9bc557bc3a89b076bbebeeaa9e792d28bbd25f59858a53d7e25e2a696e",
+      "bytes": 48930
+    },
+    "cuentas/pagina/cuentas.css": {
+      "sha256": "e9e205437c8f0179ff52fc33f67e274996b27fdaab51d64c8fe566619d12c3e9",
+      "bytes": 10164
+    },
+    "cuentas/pagina/cuentas.js": {
+      "sha256": "810cfb0bbd1763c33ae0e476aa18a6b56234cfc3be689679ccb37a8946e9de25",
+      "bytes": 38133
+    },
+    "cuentas/pagina/index.html": {
+      "sha256": "24369c5850414ab96fc68ccf0bfffb35fd5a8d6dd098c52b66d7cdcdbc089aba",
+      "bytes": 813
+    },
+    "cuentas/permisos.mjs": {
+      "sha256": "7695842156de41e4c1c0fe8ff8e259896f6f0fe6ee3720c52b7fa13d845e8598",
+      "bytes": 14660
+    },
+    "cuentas/red.mjs": {
+      "sha256": "dfe8ff480d8717f78f7323e5d4533136f950f2cd6847e7604d01d25b874e90cb",
+      "bytes": 24981
+    },
+    "cuentas/redes/index.mjs": {
+      "sha256": "d9f3a1ba6ac4b752357afc6811ce5746f3ecb407a69a7c49b161d652b23147ea",
+      "bytes": 9312
+    },
+    "cuentas/redes/instagram.mjs": {
+      "sha256": "9b34a0319ba8d39909f94f583ba1a1f6a64912c01dc6c5d4a6f6f283ef4ff919",
+      "bytes": 38224
+    },
+    "cuentas/redes/mcp.mjs": {
+      "sha256": "3e0e24276c398f15da1fb77705df26c002274312cfdc498a98f3b3c6ea15b2a1",
+      "bytes": 24251
+    },
+    "cuentas/redes/tiktok.mjs": {
+      "sha256": "bac304201899981a2479b8671100f174e5cb104214d07325c2ae3917c140b9b6",
+      "bytes": 39117
+    },
+    "cuentas/redes/youtube.mjs": {
+      "sha256": "95da7c995f22d8405d0f212115f6f50ab4dc493dcfb2cf3166764cb2c507f41a",
+      "bytes": 46119
+    },
+    "cuentas/rutina.mjs": {
+      "sha256": "42d95882b8fc5ab30e960cce9a22c4bb19cd0e28466946edb61a9478a8387c85",
+      "bytes": 10510
+    },
+    "cuentas/textos.mjs": {
+      "sha256": "b5fe7924c6a7e9776b032c8bf776afdfef51923b0061b2c808d5a417bcf5a736",
+      "bytes": 29665
+    },
+    "hacer.mjs": {
+      "sha256": "63e5dcc678217c744da55adc53032040cc1b33083ee8a3e844e5a71b531f7f34",
+      "bytes": 4074
+    },
+    "instalador/LEEME.md": {
+      "sha256": "24275e89a1f49ae96ffd034539f3c3f303e33c9a02ea1ce6ec73ddaebd6d2a37",
+      "bytes": 5554
+    },
+    "instalador/LLAVES.md": {
+      "sha256": "64ba150aa8e06c8436602a808a720ac95f712bb797f5903b2cadc044b9fef38a",
+      "bytes": 9042
+    },
+    "instalador/componentes/LEEME.md": {
+      "sha256": "e24fb245b4ae641f96d01e2757416e2f2faedc08b18c4d9851391a8073c87407",
+      "bytes": 924
+    },
+    "instalador/descargas.json": {
+      "sha256": "aa2c46b4cbbbd34ef9b2a9d4585f8623a83c3630ce5c02a64c58f6594c28e765",
+      "bytes": 14621
+    },
+    "instalador/empaquetar.mjs": {
+      "sha256": "17f69aa3a9fbd36f570356cda2ef681b055b1bebbbcef43e6493e12188da2049",
+      "bytes": 21385
+    },
+    "instalador/instalar.ps1": {
+      "sha256": "40d549f409c70bef5b514d1163c9d32d8af131479b1d86b112ed64443571d1c6",
+      "bytes": 25481
+    },
+    "instalador/instalar.sh": {
+      "sha256": "8c7020b97c8410c9f0ed71e3e85da03bc90a888970e5b240604955e549868b4b",
+      "bytes": 15322
+    },
+    "instalador/llaves-raiz.json": {
+      "sha256": "87946b01de649682e91e10bec17183e4f51fe60c502471d4bc0d2fdb5565ca56",
+      "bytes": 634
+    },
+    "instalador/llaves.mjs": {
+      "sha256": "599a2e7af8f2fe16ca26acd429384fccfd076d610e652178185a53ab50da4e6d",
+      "bytes": 13830
+    },
+    "instalador/origen.json": {
+      "sha256": "5eeafb543e75dc35aad5e0d16e335193fc8aab39b478712a0fc930a3724b443f",
+      "bytes": 516
+    },
+    "nucleo/adaptador-claude.mjs": {
+      "sha256": "8e83cea056e263fa6e26923ef531181394a70e34374b4af2fdd17c1ebb276bf2",
+      "bytes": 15605
+    },
+    "nucleo/ajustes.mjs": {
+      "sha256": "a8205f9389219151a2faa3124394a2a237569ff7e783dc2447effb207d9b3a2e",
+      "bytes": 12971
+    },
+    "nucleo/avisos.mjs": {
+      "sha256": "b54e43d58456a32810bfabf73ec0a699eba1bb2d76e860d6f247d0f9aed96cc0",
+      "bytes": 16412
+    },
+    "nucleo/candado.mjs": {
+      "sha256": "7a788b89512e08480c0d6e5b864de80f122b58b846162cbdc80668528dfc9599",
+      "bytes": 1381
+    },
+    "nucleo/comun.mjs": {
+      "sha256": "13dd32c9a16e3fbc272d54234ae6b75bbc6586a9f0561aa4515e5285266a07b1",
+      "bytes": 13325
+    },
+    "nucleo/confianza.mjs": {
+      "sha256": "7cccdae9e150e1823a124bb1a020acececc77ce6c3dd07b8099a7059f636e213",
+      "bytes": 11806
+    },
+    "nucleo/consumo.mjs": {
+      "sha256": "7701715562e53b87da98f6a06283c4815cac14feac1892b40a6106e0435ceb3e",
+      "bytes": 10885
+    },
+    "nucleo/errores.mjs": {
+      "sha256": "8f471bef11265ebb1f5ba156b549a32c1658e04d12cd996480b1b2a3ee065560",
+      "bytes": 2945
+    },
+    "nucleo/herramientas.mjs": {
+      "sha256": "dbca2082aaf6f5772f34d78462faa210a0f77e32ba47098dd6fc516b690ba004",
+      "bytes": 5102
+    },
+    "nucleo/notificador.mjs": {
+      "sha256": "aa0afbdf6f1a0e64b82ffc74314c76141b65c6d42face8f1b4a5fca19cf87a50",
+      "bytes": 7694
+    },
+    "nucleo/ordenes.json": {
+      "sha256": "44374961884886b439097f74c69d48cd0815ef2329c7013665c4dd5df8b02579",
+      "bytes": 1026
+    },
+    "nucleo/ordenes.mjs": {
+      "sha256": "488ae1f10f2ca3ab3553358a338dfcc23506e1f4fe18a6f9413b733c8c3b5baf",
+      "bytes": 4213
+    },
+    "nucleo/personajes.mjs": {
+      "sha256": "dd8b3fd7084ad3c87c956ca5c9565c60061070a53e90b4ebb1485649d038c461",
+      "bytes": 9186
+    },
+    "nucleo/puestos.mjs": {
+      "sha256": "4fe411e523527dc964356e2f39d89eac5b579a780709149cb8016b50a35a16c4",
+      "bytes": 13417
+    },
+    "nucleo/rutas.mjs": {
+      "sha256": "b82be7ee542b361360e5be4c8aad041cfbc1e2f3cb5d9e51709cb2bd004776ea",
+      "bytes": 4246
+    },
+    "nucleo/semaforo.mjs": {
+      "sha256": "bafb5e8ce1128e93b21f90cb890086dc40ee091da6e2c4acac2881a5746c6422",
+      "bytes": 6779
+    },
+    "nucleo/sugerencias.mjs": {
+      "sha256": "aa022ff3b39f383f371549aa9da7fa63312950771d78984c7deba0cf5cb89cc5",
+      "bytes": 17853
+    },
+    "nucleo/tiempo.mjs": {
+      "sha256": "3b06f85306e92db07bc66daae5c7c2a48aff3f5970187fe118bc60452049fffa",
+      "bytes": 5391
+    },
+    "nucleo/trabajos.mjs": {
+      "sha256": "1ed94d3dd25adab4e6204effbc712bceb965edcdce4682dab754f18ea20ce121",
+      "bytes": 11404
+    },
+    "nucleo/turno.mjs": {
+      "sha256": "de12f529ee0f72c1d1a3f73f140ce3c5cb95a2a97dcac4fae4ae57cf9f5a5636",
+      "bytes": 5492
+    },
+    "oficina/ajustes.js": {
+      "sha256": "fffd6d96c6a1f867a1dd761518b62eda0a4eff0f27db7f589bcad2257847f75c",
+      "bytes": 25113
+    },
+    "oficina/arranque.css": {
+      "sha256": "2bab409ea2e2a8bb229b4a533a9cf8816b5123a0c26e8f3185d910147bb6bb58",
+      "bytes": 5176
+    },
+    "oficina/casa.css": {
+      "sha256": "5fe87b7ba5adab72bfd922618ffdc2c8df4eed51b3d1e7753c9fd7b7cf5d6943",
+      "bytes": 7101
+    },
+    "oficina/casa.html": {
+      "sha256": "6576b3b2a0efdd43c5e0433cdc91698405b21b52f5177eea6e3216e66cb1441b",
+      "bytes": 7137
+    },
+    "oficina/datos/fichas.js": {
+      "sha256": "96a931646e095bbb77dbe6f0a5ee49de784d58ef4949dbda31a17e86296f153f",
+      "bytes": 6937
+    },
+    "oficina/datos/puestos.js": {
+      "sha256": "6e56bb81a664191dca56dd976c9be30cd17aa7da9343dc337792165ae0da9e35",
+      "bytes": 2600
+    },
+    "oficina/datos/textos.js": {
+      "sha256": "02c89731f64acc87e863a2cad17406f00d97af3d75d3c41a4e708236a158d016",
+      "bytes": 6710
+    },
+    "oficina/escena.css": {
+      "sha256": "e3e859c6ce793b0c26aa01351a6e864158b16ac4b1c3dd3ed77e9b2b443c6844",
+      "bytes": 18023
+    },
+    "oficina/estilo.css": {
+      "sha256": "32fe231bcb4147cac6d55dd9e007f543519e8b999116b1bb04ab6b0fe3df43ec",
+      "bytes": 23548
+    },
+    "oficina/logica/calidad.js": {
+      "sha256": "ba97e9f2e9e522167659c9e31e4320ff0ff3155cf12d57ecd957e90a3c047c78",
+      "bytes": 4653
+    },
+    "oficina/logica/camara.js": {
+      "sha256": "b16e4d02a91364d1fdd71712aa012aae83f5faf4cb7f685ef0d4db297e779121",
+      "bytes": 5214
+    },
+    "oficina/logica/caras.js": {
+      "sha256": "b2c3a1803e8e0ff41f7ec0257a5bebe867a99cebd0422da5e0c12e08fb268be6",
+      "bytes": 4476
+    },
+    "oficina/logica/equipo.js": {
+      "sha256": "eed8ebb81746203f72da9b5505e9f8f990262ebed4c66b2470c94e953d2db99d",
+      "bytes": 1270
+    },
+    "oficina/logica/fichas.js": {
+      "sha256": "792eaacc572690aa24dbcee20ef5c057aeb7e647129626bca7cb87ba31a1884a",
+      "bytes": 20426
+    },
+    "oficina/logica/ritmo.js": {
+      "sha256": "599a564b85b5d6ee042b8eb44065d4f5d12b6ff9a6bed30567142285bee0def6",
+      "bytes": 1142
+    },
+    "oficina/pagina/arranque.js": {
+      "sha256": "742b6411636aa22bd5e3a4e17f1a0a432230fe4b089a87240af08b001e8ac641",
+      "bytes": 13862
+    },
+    "oficina/pagina/barra.js": {
+      "sha256": "3bd4f648a7bc4c63c9ec7bc99ab6a7d7b3204a34172d905a4dbd041bd8a819df",
+      "bytes": 4792
+    },
+    "oficina/pagina/comun.js": {
+      "sha256": "be888c943c056e87cf0e73be0aaabce7e1daec2e7e9838bd22bd0886df348cbb",
+      "bytes": 14636
+    },
+    "oficina/pagina/control.js": {
+      "sha256": "38dffd0a8edec741042303004a41f80485abd21ed06d603e26514210fa3d4d9a",
+      "bytes": 6245
+    },
+    "oficina/pagina/cuentas.js": {
+      "sha256": "88ad3acdc35fa3f5e25d41851a298f46dc3177a370649d15ec5d49706497a5ca",
+      "bytes": 3267
+    },
+    "oficina/pagina/escena3d.js": {
+      "sha256": "e295458e00d66ea90acbef601e4ef608503b61b96bf3f6959018add46e6b4702",
+      "bytes": 21953
+    },
+    "oficina/pagina/franja.js": {
+      "sha256": "6f4800771e9f0744ed04dfdc42cd9a49e494521caa3ddf42fc4b45cb659c78d6",
+      "bytes": 7533
+    },
+    "oficina/pagina/graficos.js": {
+      "sha256": "1a6f1693599b372450b17564983ca8778b82da0cde7eb04a66824239ada1e8d3",
+      "bytes": 18828
+    },
+    "oficina/pagina/inicio.js": {
+      "sha256": "998e67006e84c31ba7c2284861dd61f7c68ecb7d175e6ba9ae9088a11728d422",
+      "bytes": 13346
+    },
+    "oficina/pagina/otras.js": {
+      "sha256": "e1eaf4e732c1135785936156f4a6a352aebc96b1ae337181ba36990f6b63eb20",
+      "bytes": 6031
+    },
+    "oficina/pagina/panel.js": {
+      "sha256": "46f2313004b6dab59eea258e68df95a04c9961d908a3c89ae7a81911f8ed5180",
+      "bytes": 28416
+    },
+    "oficina/pagina/personajes.js": {
+      "sha256": "bcd737e8060c80d683e9318138b17411eca38b3e97dc970083362b05a0c06a86",
+      "bytes": 40191
+    },
+    "oficina/pagina/pieza.js": {
+      "sha256": "e4af0997143cabd6734dd23c5f3ce0161685c8bc22146e2d304771ae154f4592",
+      "bytes": 10434
+    },
+    "oficina/pagina/placas.js": {
+      "sha256": "37236134e914c7c01f5a8a03ef7ffad847797fa4ec68f6561b6b5dcf4c0f6b48",
+      "bytes": 11512
+    },
+    "oficina/pagina/retrato.js": {
+      "sha256": "e3ffa04ce78c4bdaa64a42f2cbdd801419298d8f511f314facd58b22eee9025e",
+      "bytes": 5836
+    },
+    "oficina/pagina/rutas.js": {
+      "sha256": "1de78a78cbddf6340ee3ef72c4dc421af3d3540afe36b83875baef6626793f8b",
+      "bytes": 3988
+    },
+    "oficina/pagina/semana.js": {
+      "sha256": "c4465828223f4d34e5e489e6717eabc6a5deef946449cfa3bdfee58df9c85219",
+      "bytes": 20568
+    },
+    "oficina/pagina/sencilla.js": {
+      "sha256": "31ad60d3a22a193ba4e164fb45338ec2c50385e97faf6a463b864a0280e11f0d",
+      "bytes": 4963
+    },
+    "oficina/pagina/sinterminal.js": {
+      "sha256": "a7f932856d7717e8519895804e155ce9322c671576e4ba6788c07d82378f6759",
+      "bytes": 5716
+    },
+    "oficina/pagina/ver.js": {
+      "sha256": "57e55e32b17b54ce901536613901e742f5b3b720572815419872f5be1f9de553",
+      "bytes": 3275
+    },
+    "oficina/personajes.css": {
+      "sha256": "bcbe2a3779bbad7745889a108ca43ea9e9ed85746bf998777f0fdcbee9fa70fd",
+      "bytes": 6945
+    },
+    "oficina/semana.css": {
+      "sha256": "06c5994437e7ed07538c679bc0b2be61778f41bd806fc13ed45cc85033a2c670",
+      "bytes": 10475
+    },
+    "oficina/tres/actores.js": {
+      "sha256": "5fe988f7bad71ff2da8977d8aa00004a409766924f8f4ef027f8ab859b03edd2",
+      "bytes": 28847
+    },
+    "oficina/tres/armar.js": {
+      "sha256": "327bf857606883ccdec0893a60516861ec71dd998c89c80a1d01ddd9c44fa53c",
+      "bytes": 2324
+    },
+    "oficina/tres/atlas.js": {
+      "sha256": "6ed1ba58ecb92b421dc5e5b4530d978606e1653e0a41e45a41a56d59b44a2e53",
+      "bytes": 6260
+    },
+    "oficina/tres/bloques.js": {
+      "sha256": "3144f1c0a5a667568f1642fb1e64bb6a17d8130644976659d50b0879450b68f3",
+      "bytes": 9364
+    },
+    "oficina/tres/casa.js": {
+      "sha256": "781cd1f966264ea93c925cbcad5e8f86bb7a879fab101ca368d5cfe5f70912ad",
+      "bytes": 30541
+    },
+    "oficina/tres/escena.js": {
+      "sha256": "832079801e6ff7df7d08350fc78a162b7428213f7a9df17fd3bb2a6537b2925d",
+      "bytes": 51433
+    },
+    "oficina/tres/obrero.js": {
+      "sha256": "00c28c83af542cefdf7e7c0dfda3e43d907b827258b2600a558cf03097f3f014",
+      "bytes": 1628
+    },
+    "oficina/tres/personaje.js": {
+      "sha256": "5c6523e05e166304f87eb12d8789435327b7d96183689a6b1ccfb9b158e2b0e1",
+      "bytes": 58593
+    },
+    "oficina/tres/poses.js": {
+      "sha256": "9fd9a3ddf2627d6ccd501d7a73f169fa63345af7a8e36a6b6b4fed6c4d923e12",
+      "bytes": 19771
+    },
+    "oficina/tres/sombras.js": {
+      "sha256": "9ce1ac066dca55c18fe504429d37bf3a1e638c5d9ea573a9a5224adbb64b3e28",
+      "bytes": 8381
+    },
+    "oficina/tres/tableros.js": {
+      "sha256": "bdba062b42f764dd45ee08a49b4653db863d7deb7179a39b998d58832d94949b",
+      "bytes": 7496
+    },
+    "oficina/util.js": {
+      "sha256": "07d121deb21ec9384a6bfac0063f57b5c2c982dda5a768a98340d4ef7df2544f",
+      "bytes": 11827
+    },
+    "oficina/vendor/LEEME.md": {
+      "sha256": "1c399ac007b1f9038b5a4de9e755bafbecc34cee49d8a650ff5494fad3e42c42",
+      "bytes": 2774
+    },
+    "oficina/vendor/three/LICENSE": {
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+      "bytes": 1081
+    },
+    "oficina/vendor/three/three.core.js": {
+      "sha256": "9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6",
+      "bytes": 1458113
+    },
+    "oficina/vendor/three/three.module.js": {
+      "sha256": "9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea",
+      "bytes": 662772
+    },
+    "oficina/vistas.css": {
+      "sha256": "1810e77cbbdda5cd15bdef7a12b9e693cf0c9f14ecf817ea54798eb4ced2b6ff",
+      "bytes": 29526
+    },
+    "package-lock.json": {
+      "sha256": "d39ef9944c111ae7f277c3bfebdae5f47fe4671d86807c0857bac9412e0b5a61",
+      "bytes": 7151
+    },
+    "package.json": {
+      "sha256": "0a335dd383e1110606722a801b6c8fa1eae394247d4ff8d4270d39ef3541cdaa",
+      "bytes": 346
+    },
+    "sistema/abrir.mjs": {
+      "sha256": "ff73e6df8bd018af22653bd7e84254bcc2dd8902a8a8b75f9f0530d45496b5aa",
+      "bytes": 2290
+    },
+    "sistema/accesos.mjs": {
+      "sha256": "5dc3a0eea8a69fb47494091e8b68a1b8c95dab2113ddb791e0d6a0d45fc8a676",
+      "bytes": 13582
+    },
+    "sistema/actualizar.mjs": {
+      "sha256": "c13716dc782a3e7b2a34c4236473d8d03f9aed47afc9d37074145bf0cba3f333",
+      "bytes": 71732
+    },
+    "sistema/armar.mjs": {
+      "sha256": "b06bd6a800c2111f5904e3a78d446b053b5e336baaea8a6bb0988962c21a13a7",
+      "bytes": 42151
+    },
+    "sistema/autoprueba.mjs": {
+      "sha256": "cac089453ae53d61967124a59e234c66349e2edf3bb530cdf2ed1fb2c2ac38ac",
+      "bytes": 4056
+    },
+    "sistema/carpetas.mjs": {
+      "sha256": "33e40380ed16abd4cffa169c11b80e2cd21ad346e141a77d1435cdef70b6cc67",
+      "bytes": 89743
+    },
+    "sistema/componentes.mjs": {
+      "sha256": "909f9ba4774504faa8c94eb8d49ab5175d4cc0318232bb27fe19fd4726734ff1",
+      "bytes": 91276
+    },
+    "sistema/copias.mjs": {
+      "sha256": "c035cc112d1ff55ceefb026f73e5eabab82f3309a9e7208d18caa0a326248fba",
+      "bytes": 74619
+    },
+    "sistema/descargas.mjs": {
+      "sha256": "d4d9589e54399470388bbec3dd413c4d6d3cf539ec7e46aa004a901b8af666e0",
+      "bytes": 12801
+    },
+    "sistema/desinstalar.mjs": {
+      "sha256": "787c9a1501166dc33583c56bdecd681123d8ca00cfa4e82cace9fcf3a3dd7f57",
+      "bytes": 32895
+    },
+    "sistema/diagnostico.mjs": {
+      "sha256": "8c28129cedc1a6e1d67631e90684b06d278f91f6718156a56a0455b74a19feb9",
+      "bytes": 57191
+    },
+    "sistema/instalar.mjs": {
+      "sha256": "90316c72f803a188ecebec4b09dc8f0d5d17f75f5d1f947e9c87e165c860f920",
+      "bytes": 30486
+    },
+    "sistema/latido.mjs": {
+      "sha256": "0c1153a24736e0a8c08bb339ccf64c132e22a3f5246b9ff02ab9030b072b170d",
+      "bytes": 8487
+    },
+    "sistema/librerias.mjs": {
+      "sha256": "04f7e56acfd64b5702521da11feb48e7af0202a6fe45ec710250f4940e20e1c2",
+      "bytes": 20821
+    },
+    "sistema/mantenimiento.mjs": {
+      "sha256": "f5bc75419001732ee9c75f9c070c4ab24d7598cd5422c0e6d3f90dd1e61a4a23",
+      "bytes": 10015
+    },
+    "sistema/motor.mjs": {
+      "sha256": "952a5a75f9fd842390a1dee5448f10afdbc187866dad223e60047a9b52309d46",
+      "bytes": 27989
+    },
+    "sistema/ordenes-carpetas.json": {
+      "sha256": "d23e7d277aa13f5aa2ce9132857843cdd797b86741903bf4f6f61c4c5c604acb",
+      "bytes": 1046
+    },
+    "sistema/ordenes-mantenimiento.json": {
+      "sha256": "6b19a917ae2b017e5977c12660e4521f93b2a5aecc778e00ea6e7a805dbe4318",
+      "bytes": 2252
+    },
+    "sistema/ordenes.json": {
+      "sha256": "ec0a08c1917370eb0434943e071e9275ae416ba414ebd900440ca3a07975514c",
+      "bytes": 763
+    },
+    "sistema/pagina/anotaciones.mjs": {
+      "sha256": "63b0c5ac2d32c9c8750a5376a57d91157cfadc291e1d740c855e150b21a933e2",
+      "bytes": 5441
+    },
+    "sistema/pagina/arranque.mjs": {
+      "sha256": "373a6b415dc03b285a3e005b9802f463a6329a9fb6e26cd9d563c288e18d55bd",
+      "bytes": 16206
+    },
+    "sistema/pagina/avisos.mjs": {
+      "sha256": "0b3e215eeb70bcfc87d2bdb5422ef36fa76bce00dfe2c01cb1a1ee48f6422d20",
+      "bytes": 6683
+    },
+    "sistema/pagina/ayudas.mjs": {
+      "sha256": "f3ba5f185976f6508172975b5ef5c26c14bb4fccf56cdd276a3594d0c5aef835",
+      "bytes": 14753
+    },
+    "sistema/pagina/estado.mjs": {
+      "sha256": "a5d13947ae325de68bb148bc42f6b1385081a495fdd90168c4323fc01c2eac62",
+      "bytes": 28551
+    },
+    "sistema/pagina/estratega.mjs": {
+      "sha256": "660042b55a8ebd4b0f2b6067323481373661492dbe3187e36b47f4a6cf9b0033",
+      "bytes": 24792
+    },
+    "sistema/pagina/franja.mjs": {
+      "sha256": "865c50a807ebb6a9ffa8f56ab50b326508c98e26a87f0b3211fa5f527ad2c564",
+      "bytes": 7804
+    },
+    "sistema/pagina/frases.mjs": {
+      "sha256": "545cddd31a1ea348e5a817975119a10b11ae5e5ba53f57326aa1576a856d5ba2",
+      "bytes": 5051
+    },
+    "sistema/pagina/imagenes.mjs": {
+      "sha256": "aa0e702ab1a1af2ce6a1ffa45818768e2af1ed4202887341d9a72385fdb3e7dc",
+      "bytes": 7374
+    },
+    "sistema/pagina/instalacion.mjs": {
+      "sha256": "ca2da918829fe2c3173a020073706735cacf0632329d583a76290b60035ec87f",
+      "bytes": 3288
+    },
+    "sistema/pagina/lo-que-ya-se.mjs": {
+      "sha256": "74038e46fadd37eb56f677d6a963aa622a7b0e85d31a47b9f291d8ae90fc2474",
+      "bytes": 6304
+    },
+    "sistema/pagina/markdown.mjs": {
+      "sha256": "35863be92d09237e1f284a824f0b36009ed91086a3dc76ccbf37c03626ac665d",
+      "bytes": 8119
+    },
+    "sistema/pagina/medios.mjs": {
+      "sha256": "a235627857e557fe54fefe20966818e7abd7ce220086725df70c91c70eb717d4",
+      "bytes": 2738
+    },
+    "sistema/pagina/personajes.mjs": {
+      "sha256": "dfa2b30814f61904ebd74df86d15cc15d48f6e93b2f71159d90ad6f01d72d70f",
+      "bytes": 8786
+    },
+    "sistema/pagina/rutas.mjs": {
+      "sha256": "2488444f2d48433c3ce759097cd36636f0657af96fed012c8c2764256d730a00",
+      "bytes": 14367
+    },
+    "sistema/pagina/rutina-casa.mjs": {
+      "sha256": "b03ff362aa12c6e3c10c28004b0a529579dd93df7f9a00fac880934911fc76ed",
+      "bytes": 5627
+    },
+    "sistema/pagina/salas.mjs": {
+      "sha256": "e7ac19d3118cd082ddb1ca8f2ef2b20e92b23752b9ef427145535bfc40e84494",
+      "bytes": 42310
+    },
+    "sistema/pagina/seguridad.mjs": {
+      "sha256": "9b26e39b5e762be84f724d338cad9f521e251b2c44b770581ae4a2e0f9561acc",
+      "bytes": 21927
+    },
+    "sistema/pagina/sesiones.mjs": {
+      "sha256": "c8badf6fe19e882042374fceab2b5cb11945192c923ecadd74b9d400c0d9948e",
+      "bytes": 4526
+    },
+    "sistema/pagina/video.mjs": {
+      "sha256": "ec811f3c50a950c8d050488d2e9afac811e7d12f28017ff8d6d264754ee963cd",
+      "bytes": 13833
+    },
+    "sistema/paquete.mjs": {
+      "sha256": "ff433ab74f9a8b35d05cab9283244dd9e515280f280bcc670a04611a4e8c16b6",
+      "bytes": 10276
+    },
+    "sistema/partes.mjs": {
+      "sha256": "bc530e0bfffe9ea20cd9a6c1257391c3a12c7bd334cfbc31eb5c98a2c0652853",
+      "bytes": 10002
+    },
+    "sistema/permisos-de-la-oficina.mjs": {
+      "sha256": "05f228d39af471a7fdbb0b4b4c1dfec91ec2b6e85fee3f73e085c432da9409db",
+      "bytes": 25473
+    },
+    "sistema/producto.json": {
+      "sha256": "0f0746c0e7ab46e9249a98c43d6b325f778f7d2b80f699eee0d3431806f63e7d",
+      "bytes": 140
+    },
+    "sistema/puestos.json": {
+      "sha256": "48aeaf3074ea0fc3b034e87dd0fa930597722ec7925c250801a8437d4bd15ee2",
+      "bytes": 483
+    },
+    "sistema/reparar.mjs": {
+      "sha256": "c75b029c5b8c00ce78e21b473b24fcee1e798d2fea6f0dd7a1fb6ea60f10cf85",
+      "bytes": 7886
+    },
+    "sistema/revisar-modulos.mjs": {
+      "sha256": "dad47b24efb0f3bbce021ff071e1e720bd5c96f40eec81a60333fb303177ad51",
+      "bytes": 5607
+    },
+    "sistema/ruta.mjs": {
+      "sha256": "91a353c56c5cbce87f215f9e364f4c163c0a3899033a2601005ce299106af7ba",
+      "bytes": 27646
+    },
+    "sistema/rutinas/actualizar.mjs": {
+      "sha256": "1d424d65292a9c8212b649523dd7c8c67ce0fe6499aca3f2f18474ed6a491402",
+      "bytes": 2501
+    },
+    "sistema/rutinas/casa.mjs": {
+      "sha256": "f741ed3d0242da68320dfe3b407a43217d6e55d8a80c42a7a0d18f6b63600b43",
+      "bytes": 53
+    },
+    "sistema/rutinas/copias.mjs": {
+      "sha256": "d74a189aab46783e311e6c35b4c6ea6ea79ae156f4b661d026570f50e46aa00e",
+      "bytes": 2090
+    },
+    "sistema/rutinas/cuentas.mjs": {
+      "sha256": "e6615d2353869fcd5b02625ef8ea52d60adde14c5f2eae96c50f9c9b3869ef29",
+      "bytes": 129
+    },
+    "sistema/rutinas/partes.mjs": {
+      "sha256": "80df3d75399cad35c57d3cff905a7c29d77d408cd58ba621087a0718d7a5e76b",
+      "bytes": 2311
+    },
+    "sistema/rutinas/semaforo.mjs": {
+      "sha256": "4cbd46a7e728cc14f24f1dc6c527a353e5c304eb6c2d18cc7e914e876ed398ce",
+      "bytes": 1157
+    },
+    "sistema/sello.mjs": {
+      "sha256": "608204d26c7336e2f510eed01a9da25ce63916245556dc32ca24490ff15837b1",
+      "bytes": 21323
+    },
+    "sistema/servidor.mjs": {
+      "sha256": "bdce3b2bb222ded170c724784e271493ed94c2edd02e729538fc6d065da8d0aa",
+      "bytes": 19424
+    },
+    "sistema/tareas.mjs": {
+      "sha256": "2a603163d14bad920ea08b86fee9d326b1bdefd0b7253586a7f5bf28e3953704",
+      "bytes": 3329
+    },
+    "sistema/versiones.mjs": {
+      "sha256": "935b186037c3dff36936f2e091695335389892f30fa61e6bd5b2365598c2f400",
+      "bytes": 47347
+    },
+    "sistemas/editor-de-imagenes/generar/exportar-kit.js": {
+      "sha256": "8083339c6ca6ee3db774b42d1319b2f0d73c4b45cf9a7620c9b24beb946391d5",
+      "bytes": 14074
+    },
+    "sistemas/editor-de-imagenes/generar/exportar.mjs": {
+      "sha256": "8bf4394e1920d1fe3abe21137432355a80dd6ff1fadfac7e95d2f1134c137579",
+      "bytes": 10476
+    },
+    "sistemas/editor-de-imagenes/generar/huellas.json": {
+      "sha256": "de77da1064a5c575e914bbafb63bb5466793c530716a9c84ca35d32de4d6c478",
+      "bytes": 349
+    },
+    "sistemas/editor-de-imagenes/generar/huellas.mjs": {
+      "sha256": "26270153c51d59996d9819fe2106bbfaed315c76dabf3dacad124d082dcfaa57",
+      "bytes": 1671
+    },
+    "sistemas/editor-de-imagenes/generar/imagenes-de-prueba.mjs": {
+      "sha256": "6f5f3cafe92204d5ecbdf829d77230b34484209dbabcf4b3ef405e08694cd663",
+      "bytes": 6306
+    },
+    "sistemas/editor-de-imagenes/generar/lock.mjs": {
+      "sha256": "8677f2f101aa1060e438d7aeadb1f8c8277d347f49d5c40c2030283ea1673b18",
+      "bytes": 6203
+    },
+    "sistemas/editor-de-imagenes/instalacion.json": {
+      "sha256": "24024a33509d0c09f359d41d8958295916d19f6ba3af4e66242e021f29fd9913",
+      "bytes": 322
+    },
+    "sistemas/editor-de-imagenes/oficina/comprobar.mjs": {
+      "sha256": "5c52f721e18b5af4dcf9b224bb13fadf89a605eca966a3d91eca80e8e1c8fc53",
+      "bytes": 5231
+    },
+    "sistemas/editor-de-imagenes/oficina/puppeteerrc.mjs": {
+      "sha256": "a9155a13995a1aa6a0b2de39cc6a2d7d4c4b550b9af9d18b8a04f2b6db191072",
+      "bytes": 1536
+    },
+    "sistemas/editor-de-imagenes/programa/.claude/commands/bienvenida.md": {
+      "sha256": "bfaab8a759cf7583c464592b54c581938569bc0a8d8edbf427e193dca929cf73",
+      "bytes": 10317
+    },
+    "sistemas/editor-de-imagenes/programa/.claude/skills/evaluador-de-ganchos/SKILL.md": {
+      "sha256": "92a934908a3098a72973419f87b643c9c445fff37d952687e9aef3332a9ea364",
+      "bytes": 12936
+    },
+    "sistemas/editor-de-imagenes/programa/.gitignore": {
+      "sha256": "0d319c881edab4efa0a72f5ba2b759f97d68383497f89e6a1e9ec7788a01ff73",
+      "bytes": 628
+    },
+    "sistemas/editor-de-imagenes/programa/CLAUDE.md": {
+      "sha256": "695b8c88035dfdc44f53245f35c6caeabc2b02f2b0a17635a2b9810718fe6f29",
+      "bytes": 62
+    },
+    "sistemas/editor-de-imagenes/programa/LICENSE": {
+      "sha256": "483613758466e86eb3acc819b248e8563ed1f3f6e8d4184800170be19111ee24",
+      "bytes": 1135
+    },
+    "sistemas/editor-de-imagenes/programa/NOTICE": {
+      "sha256": "131b8d071b15496790ecdc4b069abbc1b3e0197d3769a39b9c31117e18511efe",
+      "bytes": 662
+    },
+    "sistemas/editor-de-imagenes/programa/REGLAS-CARRUSELES.md": {
+      "sha256": "0532663825872f2707279054c3166b1e955bd36d26e4c0709b72464328837d0e",
+      "bytes": 18401
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/LEEME.md": {
+      "sha256": "34d60ab966cec7b8c2f85abbba8a7fcaf6010a90dcf9c97f2c99a6bf409b6e17",
+      "bytes": 10040
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/armar.js": {
+      "sha256": "4a45045c1294644ca25f45092858df20a51d6c2034759bf3c6a0a1721d318ba9",
+      "bytes": 7851
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/composite.js": {
+      "sha256": "871133059ca47bdb178351ba9afb91d561778ddf17fd1da4aeb19a26e6aa4d19",
+      "bytes": 10767
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/comun.js": {
+      "sha256": "021b7d35f28253b790577c753f5d4bc35f1f6df8e2b3c996d1b7d8efd90070ac",
+      "bytes": 10389
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/cutout.js": {
+      "sha256": "a5818648336f9439be90abbf9f8a2b8d84d45ddbb54d2047382ebc866fdda10c",
+      "bytes": 4209
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/ejemplo-slides.js": {
+      "sha256": "581d55de4c93358fd819d05f06a29413f9e940853a825c060cf48b38a67105fe",
+      "bytes": 2945
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/exportar.js": {
+      "sha256": "559d0e987f6e49244abac98e11dacbf0ab2b77cd0e6b4e5fc7ba7a329644fdc2",
+      "bytes": 26644
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/frame.js": {
+      "sha256": "523277a2adcd64c1eedec5a20da17e2cc2c599381ce56779846414905fb9129f",
+      "bytes": 4038
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/grade.js": {
+      "sha256": "699f6adbe0b0a3c254809c1f848c10070012a80cacdd08a0a23780e4ce8bfc7c",
+      "bytes": 1776
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/letras.json": {
+      "sha256": "93d0fd642117368b248eeb2645d68949b5e0dda75eb78c86ac8d4d0ffd735fa3",
+      "bytes": 2181
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/marca.js": {
+      "sha256": "3428ba643ae28f403c825a2d1d166c332391cc3bed6d8f0c66fb1ff4d8a2f316",
+      "bytes": 7834
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/prueba/fondo-prueba.jpg": {
+      "sha256": "5dc9768e8d50e3ed60dacc015d8ecdf578717353213c79888c90f48b61e21e7c",
+      "bytes": 52055
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/prueba/objeto-prueba.png": {
+      "sha256": "a76ed8579f97f84e581ff893fd6dd5686a6fdd314d0aadb86c9fe9b489137299",
+      "bytes": 27633
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/prueba/probar.js": {
+      "sha256": "4a3bca54457cb1f31e59a5efc71fbeb990739da16d18f1bf78c7e806cf6ed880",
+      "bytes": 19435
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/prueba/receta-prueba.json": {
+      "sha256": "960edc6806bf3f53bd9ef5dbe2cda016af3b8ea60777e50d09f3e19e215eedd5",
+      "bytes": 373
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/render.js": {
+      "sha256": "7668eb35ef9d990e378cf9f168339198a587259e767b479f3c56e86d1c1bb673",
+      "bytes": 8789
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/style.js": {
+      "sha256": "1d9436ce25472383b2a0083a763bef4b377a382ffaade7d6392496cbe2d80c94",
+      "bytes": 12321
+    },
+    "sistemas/editor-de-imagenes/programa/herramientas/upload.js": {
+      "sha256": "9897cedf671c1fc8a2afee1b4fd1845b6d0fe1e80b4303021d427d45b0fa86ed",
+      "bytes": 1861
+    },
+    "sistemas/editor-de-imagenes/programa/package-lock.json": {
+      "sha256": "8769546c7f17c18f22bdc5af5bd827727d0cc2a20e1b05ad175ad2af4fe54102",
+      "bytes": 60941
+    },
+    "sistemas/editor-de-imagenes/programa/package.json": {
+      "sha256": "354ed6e7817c8936cbeadf1112b775c9f9219c0b8db4c6571a30760321789b85",
+      "bytes": 600
+    },
+    "sistemas/editor-de-imagenes/reparto.json": {
+      "sha256": "f7c64fe0c95b224ed65b6426dc955ceb1e435ca5b4e4e3b776eff4ede94a1d4c",
+      "bytes": 3759
+    },
+    "sistemas/editor-de-imagenes/semillas/ADN-de-marca.md": {
+      "sha256": "1ab18bf791ccf27ef5477c71dc6072b43aae66740aca8eff82bbc237b1f4c2b7",
+      "bytes": 2667
+    },
+    "sistemas/editor-de-imagenes/semillas/lo-tuyo.md": {
+      "sha256": "66277e0108b34866a65afe8847c4ac513330b4d882935121e234d3efb49bd7d1",
+      "bytes": 338
+    },
+    "sistemas/editor-de-imagenes/semillas/mi-linea.md": {
+      "sha256": "062130766333ef06ff255d93f33611f5dd40c93b2222643324ede44c621c47be",
+      "bytes": 2662
+    },
+    "sistemas/editor-de-imagenes/semillas/registro-de-puntajes.md": {
+      "sha256": "2e7d407066075a93111b4b6271eac59704da2f753dd970ca4872070d424b2c47",
+      "bytes": 880
+    },
+    "sistemas/editor-de-imagenes/sin-terminal/INSTALAR.md": {
+      "sha256": "15b0fa8f0fcf8279b8facaaa5636b13a91a20b48204a811d95679a58e876d88c",
+      "bytes": 12485
+    },
+    "sistemas/editor-de-imagenes/sin-terminal/LEEME.md": {
+      "sha256": "67d1f8c2ff6726b482ee8960d24cca99b8660339f552d448c06cef2d4408a1ca",
+      "bytes": 3158
+    },
+    "sistemas/editor-de-imagenes/sin-terminal/app/.claude/commands/bienvenida.md": {
+      "sha256": "8b2bd7770671294ab1834826bcbdb838a6ebfb3beb1dc17eabeedc608b12de0e",
+      "bytes": 10531
+    },
+    "sistemas/editor-de-imagenes/sin-terminal/app/.claude/skills/evaluador-de-ganchos/SKILL.md": {
+      "sha256": "92a934908a3098a72973419f87b643c9c445fff37d952687e9aef3332a9ea364",
+      "bytes": 12936
+    },
+    "sistemas/editor-de-imagenes/sin-terminal/plantillas/ADN-de-marca.md": {
+      "sha256": "1ab18bf791ccf27ef5477c71dc6072b43aae66740aca8eff82bbc237b1f4c2b7",
+      "bytes": 2667
+    },
+    "sistemas/editor-de-imagenes/sin-terminal/plantillas/REGLAS.md": {
+      "sha256": "8cce87350fa4326386b1de7fb16561286247fb8cf1db170557773a69965be85a",
+      "bytes": 18710
+    },
+    "sistemas/editor-de-imagenes/sin-terminal/plantillas/mi-linea.md": {
+      "sha256": "062130766333ef06ff255d93f33611f5dd40c93b2222643324ede44c621c47be",
+      "bytes": 2662
+    },
+    "sistemas/editor-de-imagenes/sin-terminal/plantillas/registro-de-puntajes.md": {
+      "sha256": "2e7d407066075a93111b4b6271eac59704da2f753dd970ca4872070d424b2c47",
+      "bytes": 880
+    },
+    "sistemas/editor-de-video/instalacion.json": {
+      "sha256": "c3a54dca837d9826966e73abc81dc8642a1c3155f6ac2fdccf3e608a3406fef7",
+      "bytes": 797
+    },
+    "sistemas/editor-de-video/oficina/marcar-navegador.mjs": {
+      "sha256": "9831df4d7007a31a7c49b78e37ca25cfc19ed1fe25b46a86c29eeffc3becdb7e",
+      "bytes": 4519
+    },
+    "sistemas/editor-de-video/programa/.claude/commands/instalar.md": {
+      "sha256": "8dfb76ea3995942481d87a4270120715e8fdac02b5b080e592b703f19c1ef6c4",
+      "bytes": 3541
+    },
+    "sistemas/editor-de-video/programa/.claude/commands/marca.md": {
+      "sha256": "61aa83f8bf733beeb4cf5e0f9f8a9fed9f012194d48ebe25f95b1a2fadc2aabc",
+      "bytes": 2307
+    },
+    "sistemas/editor-de-video/programa/.claude/commands/start.md": {
+      "sha256": "c325c0610c287776f20e710586ce62ed17f440193ebdf41abcab4750505502f1",
+      "bytes": 879
+    },
+    "sistemas/editor-de-video/programa/.claude/launch.json": {
+      "sha256": "45d01ebde3b7afb248a7ca8a11f9176a280da61d4941105d246f35496bc8b9de",
+      "bytes": 187
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/animated-component-libraries/SKILL.md": {
+      "sha256": "d47558883373e7ea40bea8c6d366c8c8196671ebc12436621afa31ebe84a53a4",
+      "bytes": 22597
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/animated-component-libraries/assets/README.md": {
+      "sha256": "d1b92497f62e61f27f589615185f367d1869d9d1b7fb94a8a37eee35c1783568",
+      "bytes": 9831
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/animated-component-libraries/references/customization_guide.md": {
+      "sha256": "68b7390ed1c909579e6d57f2ad52c8d0b62da54a4fcda5b04a4bf249ad436ea6",
+      "bytes": 13895
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/animated-component-libraries/references/magic_ui_components.md": {
+      "sha256": "7c54ad7d3e805f5ccd7ab8d63ca1547967ce043a4d25c0b57a7d5fa69c9cf46c",
+      "bytes": 10025
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/animated-component-libraries/references/react_bits_components.md": {
+      "sha256": "b2184558f6d10ce3a825660a9652e181792b595adf442d788e554032efe183ec",
+      "bytes": 15557
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/animated-component-libraries/scripts/component_importer.py": {
+      "sha256": "40d625311f5f0e7951e3968ffed2c5d0fc899b44029d2631feb9dafc24d50b45",
+      "bytes": 9281
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/animated-component-libraries/scripts/props_generator.py": {
+      "sha256": "561ef9bfad167a8039b01513ffeebdd175dad055e8792aad696c5c7abcdac11d",
+      "bytes": 10395
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/awwwards-animations/README.md": {
+      "sha256": "ce6de3d0725461d19a493e0b43c9c88eef43ec9a2ff25a98e3221ebecce55026",
+      "bytes": 4645
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/awwwards-animations/SKILL.md": {
+      "sha256": "11e716b5213179f9631f0a754c1c52c290730ff54f73fbcd0d01826f78c4b86e",
+      "bytes": 17727
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/awwwards-animations/references/advanced-patterns.md": {
+      "sha256": "a6d8e651b0b96b99e5cbddc553a543347eaae8faba5f496d1655ab70620bed44",
+      "bytes": 14225
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/awwwards-animations/references/algorithmic-art.md": {
+      "sha256": "2c4a549a6a27476d526e6444e9575a289bdd4892bd36b728addd272ad091f0fe",
+      "bytes": 26719
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/awwwards-animations/references/animejs-react.md": {
+      "sha256": "4f1147084f680caf5f5c2189542a6e49d610c5f7cfd99dff87f3db285ee98de3",
+      "bytes": 13986
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/awwwards-animations/references/audio-reactive.md": {
+      "sha256": "2ae168cd5078348b1a0298a5881e30bd277af3f977da3493c530695f0aab2600",
+      "bytes": 18556
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/awwwards-animations/references/design-philosophy.md": {
+      "sha256": "7aa000a234ce1e480ebb24a59983448929ba1ba42ff719179780070e265627b5",
+      "bytes": 8481
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/awwwards-animations/references/geometric-puzzles.md": {
+      "sha256": "67ec4ec31e2f126c3199723bea96fefb93d9a8846823b6a2c97a2a17946b30ad",
+      "bytes": 24884
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/awwwards-animations/references/geometric-shapes.md": {
+      "sha256": "8650449dafe3164c2f9d863447c629f703a348f4d37935afe80e4dcfc2162e59",
+      "bytes": 22132
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/awwwards-animations/references/gsap-react.md": {
+      "sha256": "2c1a5535553159ce01e182f25b090059db615db93ab1d4208580ea77604b34f2",
+      "bytes": 13146
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/awwwards-animations/references/lenis-react.md": {
+      "sha256": "f1a463a585d6ddbafcc7eac72d76b106b6c91542000b3f1feff017d140fb9c56",
+      "bytes": 11151
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/awwwards-animations/references/motion-patterns.md": {
+      "sha256": "32dfa37a073a17e7b7e141b0e07c17694311cbbcb015d96754255d8fe1d652f8",
+      "bytes": 11374
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/awwwards-animations/references/performance.md": {
+      "sha256": "3179ac5338967453f8c230766e7a908969a20c438092c853d123f5dda46980de",
+      "bytes": 10241
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/awwwards-animations/references/physics-2d.md": {
+      "sha256": "d1e2ea47b3ed0c5c794a3077b8f742cda79c8bc02ffca0c81c37c178ed21769e",
+      "bytes": 21021
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/awwwards-animations/references/text-effects.md": {
+      "sha256": "93cc1ed798659e114931c9d21649528bde3f24a3053ab5904809582d81e0cc92",
+      "bytes": 18120
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/evaluador-de-ganchos/SKILL.md": {
+      "sha256": "ef784aed536df993cad7fd709dba39356c363ee8738f58a518afaf80651272f6",
+      "bytes": 12925
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/explainer-video-guide/SKILL.md": {
+      "sha256": "8359e7269a44f8f620d8ad9c35952293788bcc810368fab146ab2e41600126dd",
+      "bytes": 8654
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/ffmpeg/SKILL.md": {
+      "sha256": "20a0c1e35a683a6bdb2ba978cb822b950b3ead5d638e84ef711e021e52711d06",
+      "bytes": 13247
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/ffmpeg/reference.md": {
+      "sha256": "2dea49f4aa09cec01504399225bcdb0f6edb5f1099e3f10e27228a8ba32d3ac0",
+      "bytes": 4662
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/jurado/SKILL.md": {
+      "sha256": "434047a50aa37612268e40c623a38b9170e496a84304fa8b0ad215376e5cd29e",
+      "bytes": 6862
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/motion-designer/SKILL.md": {
+      "sha256": "7f83e6de5aa11ca659c4481e397e620758fd93413e1f42649a1779dad1b60dcf",
+      "bytes": 9418
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/motion-designer/rules/_video-spec-template.md": {
+      "sha256": "96444aaa168b3978a912c9bf673d2fd15e77889b28d984c8be66f07c808efd84",
+      "bytes": 8211
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/motion-designer/rules/audio-design.md": {
+      "sha256": "58b1bafefe9a10db9d52dcdafa4aa0913a8162ea903bb46aed6266ac2ada8fc7",
+      "bytes": 7935
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/motion-designer/rules/camera-movement.md": {
+      "sha256": "5666cab635b243fe8e39acbcb9ea0ad0f65edddf38e035331d0e951f0c08d440",
+      "bytes": 9005
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/motion-designer/rules/scene-composition.md": {
+      "sha256": "681923ee6d6058909414e389762f438683c4c4608bf292f266f0ebf95e703302",
+      "bytes": 5255
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/motion-designer/rules/sound-effects.md": {
+      "sha256": "449ff3e2443720593f2c6fba9d040b9d86b23dfdf35c220af41d67e9c0a2dee7",
+      "bytes": 8557
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/motion-designer/rules/storytelling-flow.md": {
+      "sha256": "67f3d8a88ab4e6b67df3693cd7f7bc3e0f9762d822e543d2ec6253eec4e51cfe",
+      "bytes": 9466
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/motion-designer/rules/timing-pacing.md": {
+      "sha256": "0fa6c64bff8ca6346a04343a0da1a75531174c6404332a027ba58aa5afd29848",
+      "bytes": 6719
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/motion-designer/rules/transitions.md": {
+      "sha256": "112b87016a17d6a794a3977b3c4840d373be8233a35f9675d7b9fcb0de7f529e",
+      "bytes": 8065
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/motion-designer/rules/visual-hierarchy.md": {
+      "sha256": "d6805414bbeeb805f7af5e7bf376a02bb93c72bceafeee527067d2388cf90979",
+      "bytes": 8466
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/playwright-mcp/SKILL.md": {
+      "sha256": "bda6567437c57012adf9ca63250ff564385af537056a6f6a062fc610e896a25b",
+      "bytes": 7862
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/portada/SKILL.md": {
+      "sha256": "a570e248145410ebffeaa8f6d2335e47ff387058d62c05144d83b06d2953e66e",
+      "bytes": 8583
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/SKILL.md": {
+      "sha256": "2f9be561c1c3659aea1b4c777a9b57733dcd466b6e85231316d2841d947584bf",
+      "bytes": 4240
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/3d.md": {
+      "sha256": "42cef6d68fb4a266ab495d35df0c60e03672b0d85c043f9b567f6aa7ff00dd0d",
+      "bytes": 2292
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/animations.md": {
+      "sha256": "4fbc3c908fa27725534a8bfeaf26c58a58750790bc0e98dc8745e27734a9abb2",
+      "bytes": 778
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/assets.md": {
+      "sha256": "68b70928aaea682165f33dc8e98278d9dca8512b50e44abc2c884ee5f3ac78de",
+      "bytes": 1604
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/assets/charts-bar-chart.tsx": {
+      "sha256": "6e5e219c596c8515336570a5bc89c233e32e695d5816dec88eb929e798eeea61",
+      "bytes": 3429
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/assets/text-animations-typewriter.tsx": {
+      "sha256": "92b5f47d6d18387a0aa008ce9dceefd30f673ae5879e16892bd4b4ea97f5dddb",
+      "bytes": 2183
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/assets/text-animations-word-highlight.tsx": {
+      "sha256": "30e707bbc90e3734fcdb0f9e869bdb9fbbaf8ded1d923951d616f5ba402ce03d",
+      "bytes": 2380
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/audio-visualization.md": {
+      "sha256": "0f4043de86639b6390e5ab888eaa66a24a10a8bd540f1443327cb88107eae1e9",
+      "bytes": 4892
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/audio.md": {
+      "sha256": "e931664ac23bc4acfa137d8b415702bb4860b4fbabd6caed0042c0902d3bec90",
+      "bytes": 3625
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/calculate-metadata.md": {
+      "sha256": "fc7c3f411a38020686e1295078fdf0ac9e1b889296192b5c7d4a4871edb2b662",
+      "bytes": 3227
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/can-decode.md": {
+      "sha256": "d2323cc4f2a884a09d167f31a4fcb36bd94adf1002de88b99bd9af1a2bc5ed71",
+      "bytes": 1677
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/charts.md": {
+      "sha256": "c6863bd1122f53f80c2211fbe19bc5e3db8a38a5d43473748da8067af10fcf29",
+      "bytes": 2942
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/compositions.md": {
+      "sha256": "3223ce9326048ef734fe880e5ddbd33e75e12dc4deb7f6043c58d11329d47f31",
+      "bytes": 3794
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/display-captions.md": {
+      "sha256": "20b8898a90536fa427a5a39571fc7deac7bde96c4c7bfdf413eee1ef4ef85530",
+      "bytes": 5471
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/extract-frames.md": {
+      "sha256": "771eb211c58130b2e4533dfec87abe584a2070c1d3dd0a0d6f16d2bb85dd237f",
+      "bytes": 5499
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/ffmpeg.md": {
+      "sha256": "1b353dfd8f81c5edca268800428e33ee4b0ad17e870f7f76969b820268e25d48",
+      "bytes": 998
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/fonts.md": {
+      "sha256": "1749e4cf82e8b157d4b0a26f46721152d3ef9e5e9a1686753b8bb6a1be83ddbc",
+      "bytes": 3484
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/get-audio-duration.md": {
+      "sha256": "720a5346ae79555e933498995d5cb04d1bfbeeee7232436d8835c3ec17d46281",
+      "bytes": 1357
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/get-video-dimensions.md": {
+      "sha256": "ed1bb6e0ae742e4bfcb18e7c50af23fc782a9d699b90d367250437c7f6da7304",
+      "bytes": 1626
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/get-video-duration.md": {
+      "sha256": "ed594a0d73a5274483f21c30e612aba57089d5bbc5437041aa32d07a8e789fd9",
+      "bytes": 1377
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/gifs.md": {
+      "sha256": "db5d84bb8da4c52c133cdc9820a5b6995db94a548df5f9838efb8d1224065787",
+      "bytes": 3707
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/images.md": {
+      "sha256": "833e0a038d7c158f58b39f9bca7efafbbc4b944a54b3ae1c95e0d5973345e22c",
+      "bytes": 2791
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/import-srt-captions.md": {
+      "sha256": "ad89cc1834dcd63ff225593f699611a1a20b57eff4ed8e587f429b36516ec82c",
+      "bytes": 2247
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/light-leaks.md": {
+      "sha256": "17d2f136f7bf2f438274a0ade43df017c360ae31175d8367ce476415c222dfca",
+      "bytes": 2305
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/lottie.md": {
+      "sha256": "6dd0a845f5cea9c0f3d2465b5678a16076f5778ad1a628abbf387dba0b929cbb",
+      "bytes": 1796
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/maps.md": {
+      "sha256": "5a531e1c925c58c4aa019c33bf2b6c0412560af3359295ab080f33e063e01d61",
+      "bytes": 11300
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/measuring-dom-nodes.md": {
+      "sha256": "4017103b03f14a041ac433be78c521ec2e9961629fae419c8b196d349637585b",
+      "bytes": 973
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/measuring-text.md": {
+      "sha256": "5cab1807b9ae9f5be3fc0e1cb0e0513a69451e31e32657d6a665573331db6807",
+      "bytes": 2783
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/parameters.md": {
+      "sha256": "9de38837a07dc406052dfbb759c58ca5298ca331d86d9aa0f4e177b339e288b5",
+      "bytes": 2387
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/sequencing.md": {
+      "sha256": "7c18f2ac36974fd7b85c01efa1135ea06a14e8492dd9fe82ced3bec0b4bb605d",
+      "bytes": 2746
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/sfx.md": {
+      "sha256": "96fcc4f0973b5ed5cd9cd0d4d0479c642984cfacd8010fc7d6186c468296626b",
+      "bytes": 867
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/subtitles.md": {
+      "sha256": "9f18ec4a9c88adf35d51b44aaf344442443fd687a4dc948366ebb683fc3ecd30",
+      "bytes": 922
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/tailwind.md": {
+      "sha256": "6212ce72abe5eaee0eb41822b2cdf944b77ad9b082426909beb2da07151e1788",
+      "bytes": 420
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/text-animations.md": {
+      "sha256": "40ac6b1bccf1c57d9edd46c74e847ec6e86fe775d3ef4fd14e1338f4a2606171",
+      "bytes": 700
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/timing.md": {
+      "sha256": "3bc19fff4fea55b16a68003d2723178e12bb60e61d0149c3d1bbb23c7389e8fe",
+      "bytes": 3961
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/transcribe-captions.md": {
+      "sha256": "ad1a62af35fe176b37ac4d98f796451ca66bcc9983207a9710ec3eca6e847738",
+      "bytes": 1897
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/transitions.md": {
+      "sha256": "f6b0ca21322d68ab516345e8d57a2039c48654c98604b673913382c854e79d86",
+      "bytes": 5816
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/transparent-videos.md": {
+      "sha256": "394ccda476e084522d544471fee92d7c65672e2cbaf2201a785c3dd5c74f31a4",
+      "bytes": 2267
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/trimming.md": {
+      "sha256": "ae00948f6a903e384c7c312896adba9b50ed592f24a5a090699b7345849b36b9",
+      "bytes": 1209
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/videos.md": {
+      "sha256": "d9d3032a57f92c759daf0bd60b3282f6810ecc9958e9093a6b828de623b05328",
+      "bytes": 3509
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-best-practices/rules/voiceover.md": {
+      "sha256": "60340034cf422052007183d031171b3c88422dd3fe85f0d915283dd8ec5df3e8",
+      "bytes": 3318
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/remotion-render/SKILL.md": {
+      "sha256": "aa051cf7aa8d6be7059b89a95e8f6f3681429b0288e49a1e47546e7abf60b1fa",
+      "bytes": 7935
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/viralidad/SKILL.md": {
+      "sha256": "66a630eaaaada1c744f05c2aba8a7cd3ef5d6df26f661b85d9b8a464560edfe3",
+      "bytes": 5623
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/viralidad/references/rubrica.md": {
+      "sha256": "9cced8eab9bc6dd91b3dce192fb0347308f9fd8e639cbb9c4c05c3954b41ca7c",
+      "bytes": 5941
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/viralidad/scripts/medir.mjs": {
+      "sha256": "3dcc05d4635ac6770bac6c6774de2e10b751b85464de871153be39cf8eb9d883",
+      "bytes": 6620
+    },
+    "sistemas/editor-de-video/programa/.gitignore": {
+      "sha256": "6926dc7920c3e93a1190dd959f0d6e47a4625b31cf0025b8bf20f116e500da72",
+      "bytes": 628
+    },
+    "sistemas/editor-de-video/programa/Audios Propios/LEEME.md": {
+      "sha256": "2ef373acd9adf54c258ec40fd527f458ec64ec99bbfbb5d6a48815026f31d8cc",
+      "bytes": 508
+    },
+    "sistemas/editor-de-video/programa/CLAUDE.md": {
+      "sha256": "b9ff1b8c6d32a49047ff45c67cdfdc3a92eb528a1ac1dcc6c1d09133fca1888a",
+      "bytes": 37495
+    },
+    "sistemas/editor-de-video/programa/Inspiracion/LEEME.md": {
+      "sha256": "42f9c3530a21dc56566a5f3b6cc33b54ae47657fb94cc59a71c1094a0387906f",
+      "bytes": 370
+    },
+    "sistemas/editor-de-video/programa/LEEME-PRIMERO.txt": {
+      "sha256": "1a18e2af967a4748e1bf067758e4dc2478dea564897370a9dc142737ad4d17fb",
+      "bytes": 1151
+    },
+    "sistemas/editor-de-video/programa/LICENSE": {
+      "sha256": "af3ae520fd9abbb2a9fa9944c4a67d4002bab37618ce35da53daab9ff415cafa",
+      "bytes": 1477
+    },
+    "sistemas/editor-de-video/programa/NOTICE": {
+      "sha256": "56e258059455adaf9163cdec6141d4d2ef38942e159212c0d24f864eec3c9991",
+      "bytes": 630
+    },
+    "sistemas/editor-de-video/programa/README.md": {
+      "sha256": "21851aec84397f5d7f640e18e6a4cf1596c21ee78af50f72038a98e42a76bba5",
+      "bytes": 12841
+    },
+    "sistemas/editor-de-video/programa/assets/landing-full-es.png": {
+      "sha256": "e261193ed43b1ecf80aed5d5eb9ef5745488c6bef0f1be59f6e338580cef739c",
+      "bytes": 295790
+    },
+    "sistemas/editor-de-video/programa/assets/landing-hero-en.png": {
+      "sha256": "aca00ead7944588dacb696c3558855da5e7a5889a4d5b48467c2fc5c73d09f52",
+      "bytes": 64480
+    },
+    "sistemas/editor-de-video/programa/assets/landing-hero-es.png": {
+      "sha256": "1ec973fe4d7cd6750978b64add86f92a16077fd72313f7d18e7bc129974c3ad9",
+      "bytes": 63468
+    },
+    "sistemas/editor-de-video/programa/formatos/Cerebro-Viral-Formato-0.md": {
+      "sha256": "a5a37c1f4bd09a7cbd51ecde874c3ebc0cc51eaf2b9e3eb3c6369ab7684dc5cd",
+      "bytes": 27189
+    },
+    "sistemas/editor-de-video/programa/formatos/Cerebro-Viral-Formato-1.md": {
+      "sha256": "e8a67ca65441d0c9cc1c90a8f8b31fb49b1e6e6a3b882970ce60d9102e2cafac",
+      "bytes": 26237
+    },
+    "sistemas/editor-de-video/programa/formatos/Cerebro-Viral-Formato-2.md": {
+      "sha256": "17d69cc3a0887bf6d6cbcc9fee3cabf04b86dd0f55221772ad523a13bbc112ea",
+      "bytes": 33195
+    },
+    "sistemas/editor-de-video/programa/formatos/Cerebro-Viral-Formato-3.md": {
+      "sha256": "00307437184337f63044a03093674c807a8fa57ede76ef10b764eb603e1383eb",
+      "bytes": 28758
+    },
+    "sistemas/editor-de-video/programa/formatos/Cerebro-Viral-Formato-4.md": {
+      "sha256": "73653212d2b8635feb902805a1f78d4c498006b7837782e9e21fb345294b5d71",
+      "bytes": 28464
+    },
+    "sistemas/editor-de-video/programa/instalador/ejemplo-plan-voz.json": {
+      "sha256": "ff084a4f7e7ad4e923cee9c7526fe201dc1007d138dadd6c58081f6059b6b01a",
+      "bytes": 667
+    },
+    "sistemas/editor-de-video/programa/instalador/prueba-voz.wav": {
+      "sha256": "003757ce12b5f8c69e6376234f0cf38bd56e4357f3a89ce0989a324377a49f58",
+      "bytes": 592508
+    },
+    "sistemas/editor-de-video/programa/instalador/terminar-instalacion.mjs": {
+      "sha256": "4028d3b94646e64f834ceda9ba0f75767abbae88ea23e3a8a695233a34de45a3",
+      "bytes": 9347
+    },
+    "sistemas/editor-de-video/programa/instalador/verificar.mjs": {
+      "sha256": "2eecd5f688d0f1fda62a269839d7978a9e2df7aea567378e29436de98d9a57ce",
+      "bytes": 3239
+    },
+    "sistemas/editor-de-video/programa/package-lock.json": {
+      "sha256": "1615f2e49a73713cf17a91fd9ba5fabe7d98d258fae3aa07eec84128b6cf3d50",
+      "bytes": 384559
+    },
+    "sistemas/editor-de-video/programa/package.json": {
+      "sha256": "7befa0a0a3198eb3c702b521bcd218e75c972e2587302aa3efd19ba73f081883",
+      "bytes": 2446
+    },
+    "sistemas/editor-de-video/programa/public/assets/ejemplos/voz-muestra.wav": {
+      "sha256": "3200b14e5beb6c40bf1bdbe905b299d266679ec1b40f8b0c64ee6e79493ca0fa",
+      "bytes": 1330446
+    },
+    "sistemas/editor-de-video/programa/public/assets/sonidos/error.wav": {
+      "sha256": "2dbb07c4c58be1adf91cc4d9513d0c0a142a82bfce5bda6c41878fdf90f45a1c",
+      "bytes": 230502
+    },
+    "sistemas/editor-de-video/programa/public/assets/sonidos/subida.wav": {
+      "sha256": "def1f56de2163dd504b7ba670264b4afccfe996c9392074bc66fff7d20703ab2",
+      "bytes": 614502
+    },
+    "sistemas/editor-de-video/programa/public/assets/sonidos/timbre.wav": {
+      "sha256": "dbf4f1ebc422ca70d33079cd820c383f5d6cf7fb19f237d9fa90e04d76bcb7f7",
+      "bytes": 729702
+    },
+    "sistemas/editor-de-video/programa/public/assets/sonidos/vidrio.wav": {
+      "sha256": "8eb7d694331779a12b13b6864c8550fee633afdd1bf8ad117d07c4543be898a3",
+      "bytes": 134478
+    },
+    "sistemas/editor-de-video/programa/remotion.config.ts": {
+      "sha256": "641e30fb6c4b696ff7f2b60c333184538a709eddee7108d3fd484ca0d7d9d5c6",
+      "bytes": 221
+    },
+    "sistemas/editor-de-video/programa/scripts/analyze-video.ts": {
+      "sha256": "4615b0d591c293cf2694efe10e54449600dbb5dd10c0f7f64958c41ec2f917da",
+      "bytes": 1926
+    },
+    "sistemas/editor-de-video/programa/scripts/armar-voz.ts": {
+      "sha256": "866c266000f9debcfd3a44acda52b03129875767c28ef4d0223ed7bb5ed385c7",
+      "bytes": 12496
+    },
+    "sistemas/editor-de-video/programa/scripts/batch-render.sh": {
+      "sha256": "84d32fef056a8cf63234dcf8361f1363c5ba13b77ea4d9a23002ef839b6850ce",
+      "bytes": 1330
+    },
+    "sistemas/editor-de-video/programa/scripts/detect-silence.ts": {
+      "sha256": "a9a163c9a3832cca0f64d929e9e2b3c838fa4d47b2d19a7a70928431128ab651",
+      "bytes": 3217
+    },
+    "sistemas/editor-de-video/programa/scripts/extract-audio.ts": {
+      "sha256": "b590e0ccb771a5cb9647aeecd7a4d64094da022b67da6d8b04fe1ab27735d534",
+      "bytes": 983
+    },
+    "sistemas/editor-de-video/programa/scripts/mejorar-voz.ts": {
+      "sha256": "e8336ad90d049506f7dd5b996d7bdff92b4bccaf603286e1287f08d959ff8279",
+      "bytes": 3264
+    },
+    "sistemas/editor-de-video/programa/scripts/portada-candidatos.ts": {
+      "sha256": "73bc9c278cf7678a7e4684f374a4f8427936358ebb887eee0ffea9bdfed1eeee",
+      "bytes": 5102
+    },
+    "sistemas/editor-de-video/programa/scripts/recortar-sujeto.ts": {
+      "sha256": "2b60452f1552967a2447f06d9d6b9d0b954b2cb0517a8a89207a191515b56235",
+      "bytes": 3268
+    },
+    "sistemas/editor-de-video/programa/scripts/remove-bg.ts": {
+      "sha256": "82058defb54206f54a8846bb7ee6942f3813efe1770c3d4ef5442617158df1d6",
+      "bytes": 1692
+    },
+    "sistemas/editor-de-video/programa/scripts/render.sh": {
+      "sha256": "a7c1854c17dbd5e8a80ccb68bb43e9d878c54e5a7d3d2dfdd2c9833e0a825a1e",
+      "bytes": 1192
+    },
+    "sistemas/editor-de-video/programa/scripts/revisar-portada.ts": {
+      "sha256": "938637d1b76ebe39a3ec962977b00c5008d3b0ad12471f35d10ca168c177adba",
+      "bytes": 3396
+    },
+    "sistemas/editor-de-video/programa/scripts/separar-musica.py": {
+      "sha256": "9a14256cd395fa9639f308085ceb2e5e82ede7bab18d3ddcf24689cd0e0cf1a5",
+      "bytes": 3650
+    },
+    "sistemas/editor-de-video/programa/scripts/transcribe.ts": {
+      "sha256": "5602544eaa9e32c2157b95ec795f6ff33acc054428313ff212ddd6ca162d774a",
+      "bytes": 2936
+    },
+    "sistemas/editor-de-video/programa/scripts/whisper.json": {
+      "sha256": "5d429e98bfe83f377fcc393313997a96d0b77c90c6f3aa7296cbf3438a6f8387",
+      "bytes": 75
+    },
+    "sistemas/editor-de-video/programa/skills-lock.json": {
+      "sha256": "9c3c5213c7bbead14fbbed53bb83a51e754f492f678e7c479e0f0b2b778a0a24",
+      "bytes": 1635
+    },
+    "sistemas/editor-de-video/programa/src/Root.tsx": {
+      "sha256": "fa01139d748969b017bd388f3bab6ae72c33ad28e63ecbfd23c5909d95218de3",
+      "bytes": 7835
+    },
+    "sistemas/editor-de-video/programa/src/components/backgrounds/ColorWash.tsx": {
+      "sha256": "263e4111b981aa45727a93fb35b72595eb65ffa9d48e498799725d31823dc9fb",
+      "bytes": 539
+    },
+    "sistemas/editor-de-video/programa/src/components/backgrounds/FondoManchas.tsx": {
+      "sha256": "ed1be61048fc460769780f0caaa351b12cd11085aa9f646cfc9b350c96828cb5",
+      "bytes": 1954
+    },
+    "sistemas/editor-de-video/programa/src/components/backgrounds/FondoNiebla.tsx": {
+      "sha256": "564930523b331e174086a0080a7fbc6d89b047146c269aaa5d6924e40edabb3f",
+      "bytes": 4377
+    },
+    "sistemas/editor-de-video/programa/src/components/backgrounds/GradientBackground.tsx": {
+      "sha256": "e2a38cfb592319042d99fd3ca06414bea6ba2740ca0f0bdc7816f23219eb6a96",
+      "bytes": 1145
+    },
+    "sistemas/editor-de-video/programa/src/components/backgrounds/GridPattern.tsx": {
+      "sha256": "5aaad358c88c0c13f4171917c1a94fcf1645bb3694483c85863938f6d13ec03c",
+      "bytes": 2639
+    },
+    "sistemas/editor-de-video/programa/src/components/backgrounds/ParticleField.tsx": {
+      "sha256": "67da0a0795cfce3b758d2bf9fd2b916533e7bcb37a9329b1259dae65d2958dc2",
+      "bytes": 2338
+    },
+    "sistemas/editor-de-video/programa/src/components/efectos/Destellos.tsx": {
+      "sha256": "8d958ee8300621a9255eac89fa55b886df9bef4c4538178e585d9f59e062f734",
+      "bytes": 1445
+    },
+    "sistemas/editor-de-video/programa/src/components/efectos/EntradaEscena.tsx": {
+      "sha256": "cb4505b872800990c93b5e7d39f3df46a3374dd77447bc66bef2ec2029f827a8",
+      "bytes": 1941
+    },
+    "sistemas/editor-de-video/programa/src/components/efectos/utilidades.ts": {
+      "sha256": "a86757319b043a632b27a7daac9d40602379a5ceed90d71cc32bdab0b1b6483a",
+      "bytes": 1475
+    },
+    "sistemas/editor-de-video/programa/src/components/escenario/Ciudad.tsx": {
+      "sha256": "cab0dad7ad8c54b8513bbb2ea428b2cd118f0895181aa8b0d637ee4b6c057916",
+      "bytes": 6945
+    },
+    "sistemas/editor-de-video/programa/src/components/layout/PictureInPicture.tsx": {
+      "sha256": "be57888e56b425a390fe1ba62ff0f14c56a63617af0c9ee7459e43faf34e4e9a",
+      "bytes": 1617
+    },
+    "sistemas/editor-de-video/programa/src/components/layout/SafeArea.tsx": {
+      "sha256": "a4fd26fa125cea0745901efff8c8022f170c9e76e110503fb90f3a1ed5d64657",
+      "bytes": 644
+    },
+    "sistemas/editor-de-video/programa/src/components/layout/SplitScreen.tsx": {
+      "sha256": "e05b82e1b55dcdc3d393f42df6b55c483dc4441d4b1158d5fdf05eaccf97c448",
+      "bytes": 1951
+    },
+    "sistemas/editor-de-video/programa/src/components/media/AudioTrack.tsx": {
+      "sha256": "9131706cdb7be6076d0decc32f6451c97e57469ea9edaeebd69fc6082a9f5296",
+      "bytes": 2135
+    },
+    "sistemas/editor-de-video/programa/src/components/media/FitImage.tsx": {
+      "sha256": "45e0dbce97f5e48c678b6f670b9b7fcb1ab3903450de6bfaabb110a126d5cfba",
+      "bytes": 2020
+    },
+    "sistemas/editor-de-video/programa/src/components/media/FitVideo.tsx": {
+      "sha256": "db0d19f6cb012a52e2790a22b0b8d90214fccf34e67c994e9a0411002732d5fd",
+      "bytes": 1002
+    },
+    "sistemas/editor-de-video/programa/src/components/media/ImageOverlay.tsx": {
+      "sha256": "c7ba3f75ae5d4b90f352e8ba0b051c43a15b0662af775a48579b8b38db8a869f",
+      "bytes": 2815
+    },
+    "sistemas/editor-de-video/programa/src/components/media/JumpCut.tsx": {
+      "sha256": "bb02bbd96014367e19e15466fad130a0375e615090d1d990f251613fd1c43e46",
+      "bytes": 1987
+    },
+    "sistemas/editor-de-video/programa/src/components/media/Slideshow.tsx": {
+      "sha256": "bd44f17748bac0ce00ed6a011e3e719e6cc109f389235670b5bd447e6effd00f",
+      "bytes": 2497
+    },
+    "sistemas/editor-de-video/programa/src/components/media/VideoClip.tsx": {
+      "sha256": "ffcc58ddd87b6bf07162d2155728a37398581b6da6ac7152c606b6359d423e31",
+      "bytes": 1393
+    },
+    "sistemas/editor-de-video/programa/src/components/narrado/SonidosEnPalabras.tsx": {
+      "sha256": "2b1291784a9374eb15e5707461ce3b648c29dbc6b4c48dffb76ab30648a04ad1",
+      "bytes": 1854
+    },
+    "sistemas/editor-de-video/programa/src/components/narrado/voz.ts": {
+      "sha256": "50a347d12eb97235aed05f3472e8c1467430e36979665fa220ad9e16e1b2bc7a",
+      "bytes": 2962
+    },
+    "sistemas/editor-de-video/programa/src/components/overlays/CallToAction.tsx": {
+      "sha256": "522bb5ff3c37c900783d90e1b85746b3fc7ffb281288151b33feb95b91dc0a3a",
+      "bytes": 2569
+    },
+    "sistemas/editor-de-video/programa/src/components/overlays/CountdownTimer.tsx": {
+      "sha256": "a04eee8b16873989e16a030e546fee18d2ac40a0f175ccfc989481de76bf55b9",
+      "bytes": 2094
+    },
+    "sistemas/editor-de-video/programa/src/components/overlays/ProgressBar.tsx": {
+      "sha256": "c2a4e8da9a53e8cce9e08fcd81a6835db91afe4ac37564b748d177ac2a7ff4bb",
+      "bytes": 1268
+    },
+    "sistemas/editor-de-video/programa/src/components/overlays/Watermark.tsx": {
+      "sha256": "2fe8cc95182df7bc47b4dc31784f1b9eae35e204771e126643cf17cfb068e20a",
+      "bytes": 1309
+    },
+    "sistemas/editor-de-video/programa/src/components/pantallas/Avisos.tsx": {
+      "sha256": "a4a73d2081f018d5b72d7cb55328a8b064b1a6159011a87a9637e7e056638b0f",
+      "bytes": 7182
+    },
+    "sistemas/editor-de-video/programa/src/components/pantallas/Chat.tsx": {
+      "sha256": "63772aa74a84ec622282bd5e4a2254945e078c75d7268ae05fd350baf75d0fbd",
+      "bytes": 4853
+    },
+    "sistemas/editor-de-video/programa/src/components/pantallas/Dispositivos.tsx": {
+      "sha256": "168b08304b84a0a9978c7cfd40a37b265a4724be36c7709c6ab40933337e7771",
+      "bytes": 2386
+    },
+    "sistemas/editor-de-video/programa/src/components/pantallas/Reloj.tsx": {
+      "sha256": "8065e8070d9ebbd4af57833ca35c4bd9969cf4abcaf777cdd81c8ec0f2184d52",
+      "bytes": 1674
+    },
+    "sistemas/editor-de-video/programa/src/components/pantallas/ui.tsx": {
+      "sha256": "cd99f3c2c681153ed09e285524541f67d84704e03e3bc9b2484dd1c6f799c288",
+      "bytes": 10131
+    },
+    "sistemas/editor-de-video/programa/src/components/personajes/voxel/Block.tsx": {
+      "sha256": "4837a2db9e65a2fb00af78a9ee7029d34b6f6739bce9b96ff72d8dd4240045fe",
+      "bytes": 3511
+    },
+    "sistemas/editor-de-video/programa/src/components/personajes/voxel/CabezaVoxel.tsx": {
+      "sha256": "484dea9a9d7f77c20cd2006d15844633cf034b4390d8ca83357e632d801a839f",
+      "bytes": 10539
+    },
+    "sistemas/editor-de-video/programa/src/components/personajes/voxel/EscenarioVoxel.tsx": {
+      "sha256": "297bf9b9451a265181e64bc9c9107e9ca40720248b4f20ebc16e4be9090ef8c7",
+      "bytes": 3556
+    },
+    "sistemas/editor-de-video/programa/src/components/personajes/voxel/Humanoid.tsx": {
+      "sha256": "3f168f1e7319b6c42618da5568fe43fbdf54eac8cd9ca5e12dcbf1a76cb219f6",
+      "bytes": 8169
+    },
+    "sistemas/editor-de-video/programa/src/components/personajes/voxel/Personaje.tsx": {
+      "sha256": "7e6948986873f7952c45b3bdcb0c137a48db20b70d3ff2088f09b92ea1b5addf",
+      "bytes": 1848
+    },
+    "sistemas/editor-de-video/programa/src/components/personajes/voxel/pixel.ts": {
+      "sha256": "ec4b59a349ad9b792cc4e4451c0211fd6c6fc3f6a99a5e2da9721daf1cb2928d",
+      "bytes": 4036
+    },
+    "sistemas/editor-de-video/programa/src/components/personajes/voxel/pose.ts": {
+      "sha256": "4e85a2dcd819f8bb1c081ead8eafe726ead3ddc067c36b2d513a6e10916ea1b0",
+      "bytes": 11328
+    },
+    "sistemas/editor-de-video/programa/src/components/portada/Portada.tsx": {
+      "sha256": "570553d376922333e8f526cfa54d4e527448496899c3d15c0fed1b9cefaabee9",
+      "bytes": 16172
+    },
+    "sistemas/editor-de-video/programa/src/components/text/AnimatedTitle.tsx": {
+      "sha256": "15f50c3f31a2842c98a275125fee3c8c2927ed5d804dbacfc9522a4119c544e0",
+      "bytes": 5588
+    },
+    "sistemas/editor-de-video/programa/src/components/text/CaptionOverlay.tsx": {
+      "sha256": "98a078b2d83fe750fce150c87dcb3510713ecdcbd608226152691c4bd92079ca",
+      "bytes": 6156
+    },
+    "sistemas/editor-de-video/programa/src/components/text/LowerThird.tsx": {
+      "sha256": "96477dc7181ccd645a10302e329be3bf9cfe28b2486ed52debcc89848cea6ce4",
+      "bytes": 3453
+    },
+    "sistemas/editor-de-video/programa/src/components/text/Subtitulos.tsx": {
+      "sha256": "17e2e89e4444f56977f505908a437d96c1132e844c9450fdfdd45e3fb4027443",
+      "bytes": 7604
+    },
+    "sistemas/editor-de-video/programa/src/components/text/TextStyles.ts": {
+      "sha256": "83e920852b36ff9a9d7266479a90a8fbfd088871d3c0afdee927b0dbb03d70c7",
+      "bytes": 1317
+    },
+    "sistemas/editor-de-video/programa/src/components/text/TypewriterText.tsx": {
+      "sha256": "02f3500ba7275f979413437e6fddb0e1dca0064e5f93bf20264a1a5996386e19",
+      "bytes": 1765
+    },
+    "sistemas/editor-de-video/programa/src/components/text/WordByWordCaption.tsx": {
+      "sha256": "1fe9c34100a83473de1d3ffe34c9e8332cd953738e3e9264069909d2407d8182",
+      "bytes": 3046
+    },
+    "sistemas/editor-de-video/programa/src/components/transitions/QuiebreVidrio.tsx": {
+      "sha256": "8c9d4569bac609f81f1f36cfc3960cb08b8dfcac576178e49ea0944d022b4893",
+      "bytes": 8848
+    },
+    "sistemas/editor-de-video/programa/src/components/transitions/TransitionPresets.ts": {
+      "sha256": "34174b06d2044dd25289f5423d58a6ff09bdcc04f42e9b5742355df0487d2999",
+      "bytes": 1956
+    },
+    "sistemas/editor-de-video/programa/src/compositions/BeforeAfterDemo.tsx": {
+      "sha256": "6fde642af27a202532b66fe4f30f3bc987a15b439d819a0bc434b992a8d694af",
+      "bytes": 1118
+    },
+    "sistemas/editor-de-video/programa/src/compositions/Showcase.tsx": {
+      "sha256": "d5e8763fa97b47ad80c0ebecd3e171f52e535250a2fafebd6e95b3a84e7a0887",
+      "bytes": 3865
+    },
+    "sistemas/editor-de-video/programa/src/compositions/ejemplos/EjemploPortada.tsx": {
+      "sha256": "2b3fb7c6b9cebc15c6bf61e35f9038574c889c93cc78f9294cd6e8302ea6601f",
+      "bytes": 2390
+    },
+    "sistemas/editor-de-video/programa/src/compositions/ejemplos/MuestraPiezas.tsx": {
+      "sha256": "216c270d2db7e3248c96563c6945a6883522d578ca569cdcdf5283df0d5fa2ba",
+      "bytes": 14720
+    },
+    "sistemas/editor-de-video/programa/src/compositions/ejemplos/PersonajeVoxel.tsx": {
+      "sha256": "7f4252e8f10ecd6ed176d31b8c9ae7e3eeb6a597917550404ba09977ff92e37b",
+      "bytes": 3707
+    },
+    "sistemas/editor-de-video/programa/src/compositions/ejemplos/PiezasPantalla.tsx": {
+      "sha256": "98f5a849479269b939eb9f6000ef8dd91e8da9ca3315336a7d72b3745679771d",
+      "bytes": 5766
+    },
+    "sistemas/editor-de-video/programa/src/compositions/ejemplos/PruebaInstalacion.tsx": {
+      "sha256": "5cbbd0e79103a822a37286ac95eb59f1f5726eb5b83dffec73cb65d6bc2f1615",
+      "bytes": 1396
+    },
+    "sistemas/editor-de-video/programa/src/compositions/ejemplos/QuiebreDemo.tsx": {
+      "sha256": "69575a6f974b7618db48811ddcb5befe2dec29ffdcd273b5d922d1ebdaaa557e",
+      "bytes": 2899
+    },
+    "sistemas/editor-de-video/programa/src/compositions/ejemplos/VideoConPortada.tsx": {
+      "sha256": "54500e7acd5b432a25ada7d3b55e179e65be090e5e256ab47a1484a951d77214",
+      "bytes": 2460
+    },
+    "sistemas/editor-de-video/programa/src/compositions/ejemplos/voz-muestra.ts": {
+      "sha256": "52b2949a6afc7d12119cec208ca84c9298f0065cc03c745a02aefb9fe87de54e",
+      "bytes": 2544
+    },
+    "sistemas/editor-de-video/programa/src/hooks/useAnimation.ts": {
+      "sha256": "556eec925e70ec7b792352a07abbcc6721755b2f307b36c05964feea597dd608",
+      "bytes": 1815
+    },
+    "sistemas/editor-de-video/programa/src/hooks/useCaptions.ts": {
+      "sha256": "00b810ffff88b1db8b0c4b0e88c7e76b743246ce47b88a71053c94d7d343aed5",
+      "bytes": 954
+    },
+    "sistemas/editor-de-video/programa/src/hooks/useColorScheme.ts": {
+      "sha256": "3f2041885871efc01f15346c6e8f40e98758e05ef90411461345ac91e41d2b67",
+      "bytes": 288
+    },
+    "sistemas/editor-de-video/programa/src/hooks/useSilenceSegments.ts": {
+      "sha256": "2e805776ce1d956fcc95a1fba2868e8b63fcf8f4720412b7ab5e363d9b9e68c5",
+      "bytes": 1626
+    },
+    "sistemas/editor-de-video/programa/src/hooks/useTranscription.ts": {
+      "sha256": "1e3fe0e49e9e1babba9463a5c84864cb057c3fce23f96dc01d054517e976ae95",
+      "bytes": 1311
+    },
+    "sistemas/editor-de-video/programa/src/hooks/useVideoMetadata.ts": {
+      "sha256": "89c98174176c7ceb49d6eb031bcd53de3e186f3125283e9e7b93baa7f2df3b21",
+      "bytes": 942
+    },
+    "sistemas/editor-de-video/programa/src/index.ts": {
+      "sha256": "7d62d3e2eb129f0540f4cd5ec1ceacc5e04ddfb98c37458e70699f908df65ff2",
+      "bytes": 211
+    },
+    "sistemas/editor-de-video/programa/src/presets/brand.ts": {
+      "sha256": "d3696d8f0863f3550e87eab23c4d99e16ff7027e54bbac43c81c8f33d8b809e1",
+      "bytes": 408
+    },
+    "sistemas/editor-de-video/programa/src/presets/colors.ts": {
+      "sha256": "8f62373cb9234f15a8ff11eb6201f284f69bf5b43098441b880fb19bea1e32fd",
+      "bytes": 1736
+    },
+    "sistemas/editor-de-video/programa/src/presets/dimensions.ts": {
+      "sha256": "64cc2149af38d33cfd7e3655ec2d191e5b8d67648f640bdb3ebac7e3d56b172b",
+      "bytes": 1291
+    },
+    "sistemas/editor-de-video/programa/src/presets/easings.ts": {
+      "sha256": "3d3feac092e42971ae1014a80d68cdb147823d422e9c6da0fa1ea2da9f2717ee",
+      "bytes": 650
+    },
+    "sistemas/editor-de-video/programa/src/presets/fonts.ts": {
+      "sha256": "b1753ca48310f18287bdc87d7d0bf92b1f8b4e7f5f1d795378ba0a03aaf8355e",
+      "bytes": 1063
+    },
+    "sistemas/editor-de-video/programa/src/schemas/common.schema.ts": {
+      "sha256": "db9edda0cdb04745394843699ffc5b5fdc12630299a9c21bb94724369973dcbf",
+      "bytes": 766
+    },
+    "sistemas/editor-de-video/programa/src/schemas/editing.schema.ts": {
+      "sha256": "f7c55a9a2688259d7ac077496a5dfac326206f16c1942b78d4a24bd4e1085cd5",
+      "bytes": 2493
+    },
+    "sistemas/editor-de-video/programa/src/schemas/media.schema.ts": {
+      "sha256": "ed54f9df583fe793762a111e14af5ecfcfafe45d6cbb26aa63dd6c8b73d3cca6",
+      "bytes": 975
+    },
+    "sistemas/editor-de-video/programa/src/schemas/text.schema.ts": {
+      "sha256": "4a4e51c1184dedc6b4d37e62e988144d40f29f23fc0b335ef41d630a4885eeea",
+      "bytes": 1376
+    },
+    "sistemas/editor-de-video/programa/src/templates/content/Presentation.tsx": {
+      "sha256": "91b63235ff5eb156c5196119b668ce314e7dd55a6b188d63fd94735e43e71bf7",
+      "bytes": 3653
+    },
+    "sistemas/editor-de-video/programa/src/templates/content/Testimonial.tsx": {
+      "sha256": "dd3875bb411712bc10371fe0eb58ec7638df6020599ef1fd15a7249c69336832",
+      "bytes": 3683
+    },
+    "sistemas/editor-de-video/programa/src/templates/editing/PodcastClip.tsx": {
+      "sha256": "879f5588c4608dca248c32fdff5776ebeab2d790e375fa9b3aebc4b7d58e14c1",
+      "bytes": 2695
+    },
+    "sistemas/editor-de-video/programa/src/templates/editing/TalkingHeadEdit.tsx": {
+      "sha256": "8015bff1935dd7ff0f8de1015a68d795225b49a45b310366720845df4a708fb6",
+      "bytes": 4565
+    },
+    "sistemas/editor-de-video/programa/src/templates/promo/Announcement.tsx": {
+      "sha256": "122b520613545803072ec47dfb9ac1bd53c777d2de414c1d31ea18588014676b",
+      "bytes": 3806
+    },
+    "sistemas/editor-de-video/programa/src/templates/promo/BeforeAfter.tsx": {
+      "sha256": "a8edb4600110ceb4e864d80073d321bca9b8c2a9534d48d6538fe73c90421317",
+      "bytes": 2785
+    },
+    "sistemas/editor-de-video/programa/src/templates/social/InstagramReel.tsx": {
+      "sha256": "c388ec12b42f86a87e7af98e2b00a39dc98bc028e299b48158fa512728087d2c",
+      "bytes": 2630
+    },
+    "sistemas/editor-de-video/programa/src/templates/social/TikTokVideo.tsx": {
+      "sha256": "28523f8db353a3324bca9f7ff723814a5d16756d6c9c93220b5071ff9ced1bf0",
+      "bytes": 2893
+    },
+    "sistemas/editor-de-video/programa/src/templates/social/YouTubeShort.tsx": {
+      "sha256": "04fb55b529cb8ceb4ebb8a2123877d85fabd89ddab48827395236f0e67c6428c",
+      "bytes": 2326
+    },
+    "sistemas/editor-de-video/programa/src/utils/editing.ts": {
+      "sha256": "b1712928af326d31a535a7b780831e65b6a6acf27c3f84235b54e348e32c0b63",
+      "bytes": 1903
+    },
+    "sistemas/editor-de-video/programa/src/utils/math.ts": {
+      "sha256": "90db9fd3b556d5ffb4a8c967c0992c5cc23865f1c9774ea80b8406cfea6ea069",
+      "bytes": 2161
+    },
+    "sistemas/editor-de-video/programa/tsconfig.json": {
+      "sha256": "d346d5a02a0b59639004d31da426ed73bfbd28dcb01e9e2e69230124a26db63c",
+      "bytes": 354
+    },
+    "sistemas/editor-de-video/reparto.json": {
+      "sha256": "f80069524f9c6caeeb60a79d427504ea661f371703f0974ac2253e9e3740540d",
+      "bytes": 2542
+    },
+    "sistemas/editor-de-video/semillas/ADN-de-Marca.md": {
+      "sha256": "cb7f49c8b73b4477ecc3d23048cb036372c831fd0123d79006c1a64f9d4ec15f",
+      "bytes": 2150
+    },
+    "sistemas/editor-de-video/semillas/MisVideos.tsx": {
+      "sha256": "ae74580efeec9b8097e92b1429a4800ac4eb06b98100fdc9eb3abc20d13851c5",
+      "bytes": 1359
+    },
+    "sistemas/editor-de-video/semillas/inspiracion.md": {
+      "sha256": "b9cc8cdbe3fe2fe32911a8663167335c0a0237f22dabb31a8c7894065793fcca",
+      "bytes": 291
+    },
+    "sistemas/editor-de-video/semillas/registro-de-puntajes.md": {
+      "sha256": "0e7bb20730766804d7c8ae1d9ace80028accd99e775fc7b141b2ae31d4a79eea",
+      "bytes": 587
+    },
+    "sistemas/estratega/instalacion.json": {
+      "sha256": "e51d276e84aa8ab90b52bad69c2d0ba61be07671fbe20b7474cc19e712135fbe",
+      "bytes": 453
+    },
+    "sistemas/estratega/oficina/carpetas-de-trabajo.mjs": {
+      "sha256": "37155f06a8662fa7f513a4657638e631300760e44ec11b42dbf2bdded0192675",
+      "bytes": 8791
+    },
+    "sistemas/estratega/oficina/comprobar.mjs": {
+      "sha256": "dcfae79400ce0598ea877ce293bf2abaaa128d0811910ff1231e7cb45331ab3b",
+      "bytes": 6330
+    },
+    "sistemas/estratega/oficina/rutinas.mjs": {
+      "sha256": "705d03e838357d33879b1f685a8d73bf1eb97131525cbf5de285ee9cc691695f",
+      "bytes": 10265
+    },
+    "sistemas/estratega/programa/.claude/commands/conectar.md": {
+      "sha256": "f352f1cf8c555b2ef64682dbd084e62f1f0f7ed207d086d26f5447e26293de9e",
+      "bytes": 6241
+    },
+    "sistemas/estratega/programa/.claude/commands/diagnostico.md": {
+      "sha256": "7585f95a8765553bbe4a561f441f92d762b415fa16c839d1dd9101272b0a6b96",
+      "bytes": 1787
+    },
+    "sistemas/estratega/programa/.claude/commands/empezar.md": {
+      "sha256": "96bd27ba4337022373f7467e6e68f2c5ce06ee9feb27a793015c96441e1ed46f",
+      "bytes": 10810
+    },
+    "sistemas/estratega/programa/.claude/commands/informe.md": {
+      "sha256": "7bcde6674b60b9e5506b7ed9520ed502e6b57b139f630aa08784b06a64f60375",
+      "bytes": 2302
+    },
+    "sistemas/estratega/programa/.claude/commands/instalar.md": {
+      "sha256": "53b77e2a30ceee08a84175c51784af6649d36e32cd6770cfdc0242b27c1fe64c",
+      "bytes": 3933
+    },
+    "sistemas/estratega/programa/.claude/commands/nueva-marca.md": {
+      "sha256": "4ad6e1e547d9feaf1d104583d966375731be164d7983e9239566c85dc3daf2cb",
+      "bytes": 588
+    },
+    "sistemas/estratega/programa/.claude/commands/plan-semana.md": {
+      "sha256": "39b1bfe8548a3bbd827f80fff99432bbb7ac421dc0129b331b4263acedccd52d",
+      "bytes": 2273
+    },
+    "sistemas/estratega/programa/.claude/commands/revisar.md": {
+      "sha256": "9776d8356cdbcea8557032ec593012f775a23f48ab6e7f230acedeb2d43b6c96",
+      "bytes": 6771
+    },
+    "sistemas/estratega/programa/.claude/skills/estratega/SKILL.md": {
+      "sha256": "05efcf6b24d6a94924259ae7e9f9157033c0acfaf5cdf2db01406ccbef579a61",
+      "bytes": 10921
+    },
+    "sistemas/estratega/programa/.claude/skills/jurado/SKILL.md": {
+      "sha256": "9c0c58ca918c9ffbea48cda6b1a86a84683f889d02d9aba4e91147a44e1492d6",
+      "bytes": 6404
+    },
+    "sistemas/estratega/programa/.claude/skills/leer-instagram/SKILL.md": {
+      "sha256": "93e3fca94da46bccea779916e29e264bbf267ef9f55c03199308ea75a839e618",
+      "bytes": 7856
+    },
+    "sistemas/estratega/programa/.claude/skills/leer-tiktok-studio/SKILL.md": {
+      "sha256": "ea54f300ddd85ccbb07849e39887b7dc78d3f46a2b3af75a0442d973b5e937e9",
+      "bytes": 7135
+    },
+    "sistemas/estratega/programa/CLAUDE.md": {
+      "sha256": "32bc7af1bb316c912dc0e863b8602c8cac3e165b90af6eb1c2e23127c84dad27",
+      "bytes": 6818
+    },
+    "sistemas/estratega/programa/LEEME-PRIMERO.txt": {
+      "sha256": "b1af91736582ba0351163ced20cfd005e48a18edeac614e97eeaaf743f506d8f",
+      "bytes": 1353
+    },
+    "sistemas/estratega/programa/formatos/Cerebro-Viral-Formato-0.md": {
+      "sha256": "a5a37c1f4bd09a7cbd51ecde874c3ebc0cc51eaf2b9e3eb3c6369ab7684dc5cd",
+      "bytes": 27189
+    },
+    "sistemas/estratega/programa/formatos/Cerebro-Viral-Formato-1.md": {
+      "sha256": "e8a67ca65441d0c9cc1c90a8f8b31fb49b1e6e6a3b882970ce60d9102e2cafac",
+      "bytes": 26237
+    },
+    "sistemas/estratega/programa/formatos/Cerebro-Viral-Formato-2.md": {
+      "sha256": "17d69cc3a0887bf6d6cbcc9fee3cabf04b86dd0f55221772ad523a13bbc112ea",
+      "bytes": 33195
+    },
+    "sistemas/estratega/programa/formatos/Cerebro-Viral-Formato-3.md": {
+      "sha256": "00307437184337f63044a03093674c807a8fa57ede76ef10b764eb603e1383eb",
+      "bytes": 28758
+    },
+    "sistemas/estratega/programa/formatos/Cerebro-Viral-Formato-4.md": {
+      "sha256": "73653212d2b8635feb902805a1f78d4c498006b7837782e9e21fb345294b5d71",
+      "bytes": 28464
+    },
+    "sistemas/estratega/programa/instalador/terminar-instalacion.mjs": {
+      "sha256": "cc10f369d05f02febf33fbb861fd147784a0a81e6e87189808ccf5f97f54d819",
+      "bytes": 3164
+    },
+    "sistemas/estratega/programa/instalador/verificar.mjs": {
+      "sha256": "1bcb14aa5820f54c09a556323d2f3c15fa1c984a2c87af5b89e374c7d444d66b",
+      "bytes": 6665
+    },
+    "sistemas/estratega/programa/package-lock.json": {
+      "sha256": "27be049ae8b4fea8e856a85d9d4c8ce173c2f295d9d38be60335979cf81439a3",
+      "bytes": 7156
+    },
+    "sistemas/estratega/programa/package.json": {
+      "sha256": "52b7287dcc9b0cad79d757119c7489c73d24b94011854796b525c0083babec3b",
+      "bytes": 390
+    },
+    "sistemas/estratega/programa/plantillas/marca/ADN.md": {
+      "sha256": "052d16d1653cc434caaae4ad7aeac12a1fa6d1ab5f3e117e80a79d0f858cd9c7",
+      "bytes": 481
+    },
+    "sistemas/estratega/programa/plantillas/marca/aprendizajes.md": {
+      "sha256": "b05a7ef5d4bdf6fb7ae0a90e9fe9f1681aa2b9357c486dfaccf78b801e9c8fd3",
+      "bytes": 514
+    },
+    "sistemas/estratega/programa/plantillas/marca/fechas.json": {
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    "sistemas/estratega/programa/plantillas/marca/marca.json": {
+      "sha256": "05595622e393c3469fb6bae6b67995e7d7281347bf13ce5bc11cda5aaef1d6e4",
+      "bytes": 267
+    },
+    "sistemas/estratega/programa/plantillas/marca/registro-de-puntajes.md": {
+      "sha256": "fb652d792be68c66d139f11db84a73c8b1b84a366af1f294606fc512a2dfc01a",
+      "bytes": 521
+    },
+    "sistemas/estratega/programa/plantillas/rutinas.md": {
+      "sha256": "0825d3c2bae593e710bddad7926f48196c4634c288cdf63c88a77816e846f593",
+      "bytes": 4802
+    },
+    "sistemas/estratega/programa/scripts/bitacora.mjs": {
+      "sha256": "af12339037eeada6c44fb9be028cbbe6753be6c2ec749fdd74d6b7fc6dddfb5e",
+      "bytes": 19437
+    },
+    "sistemas/estratega/programa/scripts/calendario.mjs": {
+      "sha256": "13faa0790ceeb97bf9da6777545f5306219ef9ab3dd3d9499147326955a14184",
+      "bytes": 9785
+    },
+    "sistemas/estratega/programa/scripts/comun.mjs": {
+      "sha256": "4ccb468d3c4ef11213c969daa4424cb6ec78190961e05709420658eaff4cae68",
+      "bytes": 11878
+    },
+    "sistemas/estratega/programa/scripts/herramientas.mjs": {
+      "sha256": "a6378caebae7340177b6d6517031c890f63eeea6c31decd3a2470163ad6732d4",
+      "bytes": 3550
+    },
+    "sistemas/estratega/programa/scripts/tiktok-publico.mjs": {
+      "sha256": "9c683ed366eb292259282893c875abefdbdf01ed68ea41e78d804703ccb7e38f",
+      "bytes": 5918
+    },
+    "sistemas/estratega/programa/tests/bitacora.test.mjs": {
+      "sha256": "28652e95e178a096464a8255e13d864f6d43146f4f3d049e21605bcfa9bf6432",
+      "bytes": 4986
+    },
+    "sistemas/estratega/programa/tests/calendario.test.mjs": {
+      "sha256": "ebfc729ae6df505e4792775bbc9179f61879b630587cb936f779ec07d1f7b93d",
+      "bytes": 1994
+    },
+    "sistemas/estratega/programa/tests/comun.test.mjs": {
+      "sha256": "49a829da11d0a0c98195f622c606e1767d9d1842dca209e293be7812c38eb3f9",
+      "bytes": 1834
+    },
+    "sistemas/estratega/reparto.json": {
+      "sha256": "4acab7ed425634752b8642b290b5252346d6e81742b4baa376af5862f027ccdc",
+      "bytes": 1521
+    }
+  },
+  "descargas": [
+    {
+      "nombre": "node",
+      "version": "24.22.3",
+      "plataforma": "win32-x64",
+      "url": "https://nodejs.org/dist/v24.22.3/node-v24.22.3-win-x64.zip",
+      "sha256": "e612af99f626ab415ea225af6bce5c971feb448cb5cae250bb1c3fa50c5f7d9f",
+      "bytes": 37762649,
+      "tipo": "zip",
+      "quitar": 1,
+      "destino": "node/v24.22.3",
+      "comprobar": [
+        "node.exe",
+        "node_modules/npm/bin/npm-cli.js"
+      ]
+    },
+    {
+      "nombre": "node",
+      "version": "24.22.3",
+      "plataforma": "darwin-arm64",
+      "url": "https://nodejs.org/dist/v24.22.3/node-v24.22.3-darwin-arm64.tar.gz",
+      "sha256": "ff6e17d4874b76d272212b908cc020d6e815fba5a6c7eaaa06add725840307fd",
+      "bytes": 53084299,
+      "tipo": "tar.gz",
+      "quitar": 1,
+      "destino": "node/v24.22.3",
+      "comprobar": [
+        "bin/node"
+      ]
+    },
+    {
+      "nombre": "node",
+      "version": "24.22.3",
+      "plataforma": "darwin-x64",
+      "url": "https://nodejs.org/dist/v24.22.3/node-v24.22.3-darwin-x64.tar.gz",
+      "sha256": "977614af0504c81045e7fd85596dbca0e5f951b96681516dadafedcca8c447f7",
+      "bytes": 54395976,
+      "tipo": "tar.gz",
+      "quitar": 1,
+      "destino": "node/v24.22.3",
+      "comprobar": [
+        "bin/node"
+      ]
+    },
+    {
+      "nombre": "ffmpeg",
+      "version": "9.1",
+      "plataforma": "win32-x64",
+      "url": "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip",
+      "sha256": "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd",
+      "bytes": 119467219,
+      "tipo": "zip",
+      "quitar": 1,
+      "destino": "herramientas/ffmpeg",
+      "comprobar": [
+        "bin/ffmpeg.exe",
+        "bin/ffprobe.exe"
+      ],
+      "ruta": "bin"
+    },
+    {
+      "nombre": "ffmpeg",
+      "version": "9.1",
+      "plataforma": "darwin-arm64",
+      "url": "https://ffmpeg.martin-riedl.de/download/macos/arm64/1795207104_9.1/ffmpeg.zip",
+      "sha256": "1f66e9a690a7f1c9e60b012379f8869c11818d1797f45b21dbb2f2564ba61ae1",
+      "bytes": 28623086,
+      "tipo": "zip",
+      "quitar": 0,
+      "destino": "herramientas/ffmpeg",
+      "comprobar": [
+        "ffmpeg"
+      ]
+    },
+    {
+      "nombre": "ffmpeg",
+      "version": "9.1",
+      "plataforma": "darwin-arm64",
+      "url": "https://ffmpeg.martin-riedl.de/download/macos/arm64/1795207104_9.1/ffprobe.zip",
+      "sha256": "6ef2df5f575042923a28537ab37adf936f28bf3e7b85de23a1447ed447ec1dbd",
+      "bytes": 28541295,
+      "tipo": "zip",
+      "quitar": 0,
+      "destino": "herramientas/ffmpeg",
+      "comprobar": [
+        "ffprobe"
+      ]
+    },
+    {
+      "nombre": "ffmpeg",
+      "version": "9.1",
+      "plataforma": "darwin-x64",
+      "url": "https://ffmpeg.martin-riedl.de/download/macos/amd64/1795212433_9.1/ffmpeg.zip",
+      "sha256": "35b3d82cccc2c1d644d49d15f5e57eb913a08ef68f798042c90eecec62c51f1e",
+      "bytes": 34064287,
+      "tipo": "zip",
+      "quitar": 0,
+      "destino": "herramientas/ffmpeg",
+      "comprobar": [
+        "ffmpeg"
+      ]
+    },
+    {
+      "nombre": "ffmpeg",
+      "version": "9.1",
+      "plataforma": "darwin-x64",
+      "url": "https://ffmpeg.martin-riedl.de/download/macos/amd64/1795212433_9.1/ffprobe.zip",
+      "sha256": "41ca7b7cba7992e33f1da3f1bf54db8ec103a4d387b1bfac3162062e8b1074ad",
+      "bytes": 33959464,
+      "tipo": "zip",
+      "quitar": 0,
+      "destino": "herramientas/ffmpeg",
+      "comprobar": [
+        "ffprobe"
+      ]
+    },
+    {
+      "nombre": "remotion-navegador",
+      "version": "157.0.8080.0",
+      "plataforma": "win32-x64",
+      "url": "https://storage.googleapis.com/chrome-for-testing-public/157.0.8080.0/win64/chrome-headless-shell-win64.zip",
+      "sha256": "ad0fe78fbe0783035fd71f81cd876a2e81962a40ac7de6b4f7afcbeb00901c11",
+      "bytes": 125915690,
+      "tipo": "zip",
+      "quitar": 0,
+      "destino": "herramientas/remotion-navegador/157.0.8080.0/chrome-headless-shell/win64",
+      "comprobar": [
+        "chrome-headless-shell-win64/chrome-headless-shell.exe"
+      ],
+      "para": "el navegador de Remotion 4.0.539 del editor de video (cada carpeta lo ve por su enlace node_modules/.remotion); su VERSION lo escribe el paso navegador-de-remotion de sistemas/editor-de-video/instalacion.json. Es el mismo archivo que la fila «navegador» de los estudios reducidos: no se baja dos veces (la que llega segunda se copia de la primera, ya abierta)"
+    },
+    {
+      "nombre": "remotion-navegador",
+      "version": "157.0.8080.0",
+      "plataforma": "darwin-arm64",
+      "url": "https://remotion.media/chromium-headless-shell-mac-arm64-157.0.8080.0.zip",
+      "sha256": "3d9fd9a997915fa295ba6fbd66b2eaad2b9578101aa9dcde5e2eb737afa4f459",
+      "bytes": 179230663,
+      "tipo": "zip",
+      "quitar": 0,
+      "destino": "herramientas/remotion-navegador/157.0.8080.0/chrome-headless-shell/mac-arm64",
+      "comprobar": [
+        "chrome-headless-shell-mac-arm64/chrome-headless-shell"
+      ],
+      "para": "SIN PROBAR EN UNA MAC. En una Mac con chip Apple, Remotion 4.0.539 usa su propio navegador de remotion.media (get-chrome-download-url.js: «chromium-headless-shell-mac-arm64-157.0.8080.0.zip») y espera en VERSION «157.0.8080.0-remotion-v3», que escribe el paso navegador-de-remotion (marcar-navegador.mjs). Medido bajándolo en Windows el 1 de diciembre de 2026"
+    },
+    {
+      "nombre": "remotion-navegador",
+      "version": "157.0.8080.0",
+      "plataforma": "darwin-x64",
+      "url": "https://storage.googleapis.com/chrome-for-testing-public/157.0.8080.0/mac-x64/chrome-headless-shell-mac-x64.zip",
+      "sha256": "b4a3f7e8aed11e7814fdaf49ddadab0ec3e0c7527f0ffeed5b208d7a856ebf6a",
+      "bytes": 109113968,
+      "tipo": "zip",
+      "quitar": 0,
+      "destino": "herramientas/remotion-navegador/157.0.8080.0/chrome-headless-shell/mac-x64",
+      "comprobar": [
+        "chrome-headless-shell-mac-x64/chrome-headless-shell"
+      ],
+      "para": "SIN PROBAR EN UNA MAC. En una Mac con Intel, Remotion 4.0.539 baja el Chrome Headless Shell de Google (el mismo de Windows, para mac-x64). Medido bajándolo en Windows el 1 de diciembre de 2026"
+    },
+    {
+      "nombre": "whisper-cpp",
+      "version": "1.5.5",
+      "plataforma": "win32-x64",
+      "url": "https://remotion-ffmpeg-binaries.s3.eu-central-1.amazonaws.com/whisper-bin-x64-1-5-5.zip",
+      "sha256": "f12a4ac0c70c5ce5b01930972324a6c30790d44726d3a2833ae8648b74adf471",
+      "bytes": 2159240,
+      "tipo": "zip",
+      "quitar": 0,
+      "destino": "herramientas/whisper-cpp/1.5.5-medium",
+      "comprobar": [
+        "main.exe",
+        "whisper.dll",
+        "SDL2.dll"
+      ],
+      "para": "el programa de Whisper 1.5.5 que baja @remotion/install-whisper-cpp 4.0.539 (install-whisper-cpp.js:73-75); cada carpeta del video lo ve por su enlace whisper.cpp"
+    },
+    {
+      "nombre": "whisper-cpp",
+      "version": "1.5.5",
+      "plataforma": "win32-x64",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-medium.bin",
+      "sha256": "6c14d5adee5f86394037b4e4e8b59f1673b6cee10e3cf0b11bbdbee79c156208",
+      "bytes": 1533763059,
+      "tipo": "archivo",
+      "dentro": "ggml-medium.bin",
+      "destino": "herramientas/whisper-cpp/1.5.5-medium",
+      "comprobar": [
+        "ggml-medium.bin"
+      ],
+      "atajo": "MODELO_WHISPER",
+      "para": "el modelo «medium» que usa el editor de video (terminar-instalacion.mjs:22); la suma es la que publica Hugging Face. Pasa por sistema/descargas/ y después se copia: hacen falta unos 3 GB libres mientras tanto (la oficina lo mira antes de bajarlo)"
+    },
+    {
+      "nombre": "whisper-cpp",
+      "version": "1.5.5",
+      "plataforma": "darwin-arm64",
+      "url": "https://github.com/ggml-org/whisper.cpp/archive/refs/tags/v1.5.5.tar.gz",
+      "sha256": "27fa5c472657af2a6cee63de349a34b23d0f3781fa9b8ef301a940cf64964a79",
+      "bytes": 4856849,
+      "tipo": "tar.gz",
+      "quitar": 1,
+      "destino": "herramientas/whisper-cpp/1.5.5-medium",
+      "comprobar": [
+        "Makefile",
+        "whisper.cpp"
+      ],
+      "para": "SIN PROBAR EN UNA MAC. En una Mac, Whisper 1.5.5 es su código fuente y se compila con make (así lo hace @remotion/install-whisper-cpp 4.0.539: git clone, checkout v1.5.5 y make; el programa queda como «main»): falta el paso que lo compila. Medido bajándolo en Windows el 1 de diciembre de 2026"
+    },
+    {
+      "nombre": "whisper-cpp",
+      "version": "1.5.5",
+      "plataforma": "darwin-arm64",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-medium.bin",
+      "sha256": "6c14d5adee5f86394037b4e4e8b59f1673b6cee10e3cf0b11bbdbee79c156208",
+      "bytes": 1533763059,
+      "tipo": "archivo",
+      "dentro": "ggml-medium.bin",
+      "destino": "herramientas/whisper-cpp/1.5.5-medium",
+      "comprobar": [
+        "ggml-medium.bin"
+      ],
+      "atajo": "MODELO_WHISPER",
+      "para": "SIN PROBAR EN UNA MAC. El mismo modelo de Windows"
+    },
+    {
+      "nombre": "whisper-cpp",
+      "version": "1.5.5",
+      "plataforma": "darwin-x64",
+      "url": "https://github.com/ggml-org/whisper.cpp/archive/refs/tags/v1.5.5.tar.gz",
+      "sha256": "27fa5c472657af2a6cee63de349a34b23d0f3781fa9b8ef301a940cf64964a79",
+      "bytes": 4856849,
+      "tipo": "tar.gz",
+      "quitar": 1,
+      "destino": "herramientas/whisper-cpp/1.5.5-medium",
+      "comprobar": [
+        "Makefile",
+        "whisper.cpp"
+      ],
+      "para": "SIN PROBAR EN UNA MAC. Como la de chip Apple: el código fuente, que se compila con make (falta el paso que lo compila)"
+    },
+    {
+      "nombre": "whisper-cpp",
+      "version": "1.5.5",
+      "plataforma": "darwin-x64",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-medium.bin",
+      "sha256": "6c14d5adee5f86394037b4e4e8b59f1673b6cee10e3cf0b11bbdbee79c156208",
+      "bytes": 1533763059,
+      "tipo": "archivo",
+      "dentro": "ggml-medium.bin",
+      "destino": "herramientas/whisper-cpp/1.5.5-medium",
+      "comprobar": [
+        "ggml-medium.bin"
+      ],
+      "atajo": "MODELO_WHISPER",
+      "para": "SIN PROBAR EN UNA MAC. El mismo modelo de Windows"
+    },
+    {
+      "nombre": "yt-dlp",
+      "version": "2026.11.23",
+      "plataforma": "win32-x64",
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp.exe",
+      "sha256": "622ed48023cac1daa52a3bf3a6ac38f03514de214b5f0fa069389fd0f6d17e5c",
+      "bytes": 23627865,
+      "tipo": "archivo",
+      "dentro": "yt-dlp.exe",
+      "destino": "herramientas/yt-dlp",
+      "comprobar": [
+        "yt-dlp.exe"
+      ],
+      "se_actualiza_sola": true,
+      "para": "el lector público de TikTok del estratega; se pone al día solo con «yt-dlp -U»"
+    },
+    {
+      "nombre": "yt-dlp",
+      "version": "2026.11.23",
+      "plataforma": "darwin-arm64",
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_macos",
+      "sha256": "57654854886d0398a798895aadf5173e2749fbb5e249b9f3728022ab376e11fb",
+      "bytes": 37478576,
+      "tipo": "archivo",
+      "dentro": "yt-dlp",
+      "destino": "herramientas/yt-dlp",
+      "comprobar": [
+        "yt-dlp"
+      ],
+      "se_actualiza_sola": true
+    },
+    {
+      "nombre": "yt-dlp",
+      "version": "2026.11.23",
+      "plataforma": "darwin-x64",
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_macos",
+      "sha256": "57654854886d0398a798895aadf5173e2749fbb5e249b9f3728022ab376e11fb",
+      "bytes": 37478576,
+      "tipo": "archivo",
+      "dentro": "yt-dlp",
+      "destino": "herramientas/yt-dlp",
+      "comprobar": [
+        "yt-dlp"
+      ],
+      "se_actualiza_sola": true
+    },
+    {
+      "nombre": "git",
+      "version": "2.56.1.windows.2",
+      "plataforma": "win32-x64",
+      "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.tar.bz2",
+      "sha256": "72af905d9b890c0d3f9d5107dad790cc9a6218d9fd66514556cb790e5ea91875",
+      "bytes": 207515373,
+      "tipo": "tar.gz",
+      "quitar": 0,
+      "destino": "herramientas/git",
+      "comprobar": [
+        "cmd/git.exe",
+        "bin/bash.exe",
+        "usr/bin/bash.exe"
+      ],
+      "ruta": "cmd",
+      "excluir": [
+        "dev/fd",
+        "dev/stderr",
+        "dev/stdin",
+        "dev/stdout",
+        "etc/mtab"
+      ],
+      "para": "Git para Windows completo, con bash (los guiones .sh del editor de video), solo si el computador no tiene git; se pone sin ejecutar ningún instalador. Es un .tar.bz2: el sello solo admite «tar.gz» como tipo de archivo con carpetas, y quien lo abre (el tar de Windows) reconoce bzip2 solo. Trae cinco enlaces de /dev y /etc/mtab que Windows no deja crear (su bash los simula): por eso «excluir»"
+    },
+    {
+      "nombre": "sharp-libvips",
+      "version": "8.14.5",
+      "plataforma": "win32-x64",
+      "url": "https://github.com/lovell/sharp-libvips/releases/download/v8.14.5/libvips-8.14.5-win32-x64.tar.br",
+      "sha256": "4ccba418f139120ea61f96ba0a73826aad0acbb02f162d87070244613e96ea4f",
+      "bytes": 7658567,
+      "tipo": "archivo",
+      "paquete_npm": "sharp",
+      "cache_npm": "_libvips/libvips-8.14.5-win32-x64.tar.br",
+      "para": "lo que baja «npm rebuild» de sharp 0.32.6 (el del recorte de la persona en el editor de video, dentro de @imgly/background-removal-node) desde GitHub: va antes a la caché de npm de la oficina, donde su guion lo busca primero (sharp/lib/libvips.js, cachePath); sharp además comprueba su sha512"
+    },
+    {
+      "nombre": "sharp-binario",
+      "version": "0.32.6",
+      "plataforma": "win32-x64",
+      "url": "https://github.com/lovell/sharp/releases/download/v0.32.6/sharp-v0.32.6-napi-v7-win32-x64.tar.gz",
+      "sha256": "910ea72076e7d2334d492ad2d94f8bfbf740bf8adf175b30db748303432f1814",
+      "bytes": 325048,
+      "tipo": "archivo",
+      "paquete_npm": "sharp",
+      "cache_npm": "_prebuilds/62fdbc-sharp-v0.32.6-napi-v7-win32-x64.tar.gz",
+      "para": "el binario de sharp 0.32.6 que baja prebuild-install desde GitHub: va antes a la caché de npm de la oficina con el nombre que le da prebuild-install (los 6 primeros caracteres del sha512 de su dirección, «62fdbc», y el nombre del archivo)"
+    },
+    {
+      "nombre": "navegador-puppeteer",
+      "version": "146.0.7680.153",
+      "plataforma": "win32-x64",
+      "url": "https://storage.googleapis.com/chrome-for-testing-public/146.0.7680.153/win64/chrome-win64.zip",
+      "sha256": "bcfa1f1e46ddf5f21225b82e2ba4f2e29db5d5391b07cb0c00fd184f8aacafff",
+      "bytes": 191555584,
+      "tipo": "zip",
+      "quitar": 0,
+      "destino": "herramientas/puppeteer/chrome/win64-146.0.7680.153",
+      "comprobar": [
+        "chrome-win64/chrome.exe"
+      ],
+      "para": "es el Chrome for Testing que pide Puppeteer 24.40.0 (el editor de imágenes); si cambia la versión de Puppeteer del kit, hay que cambiar esta fila"
+    },
+    {
+      "nombre": "librerias-nucleo",
+      "plataforma": "todas",
+      "archivo": "librerias-nucleo-d39ef9944c111ae7.tar.gz",
+      "sha256": "1f9985d70fa654fcb33b06e34b7a9dafbac2de5fa6db9c935d7c69443286486e",
+      "bytes": 9369675,
+      "tipo": "tar.gz",
+      "huella": "d39ef9944c111ae7"
+    }
+  ]
+}
