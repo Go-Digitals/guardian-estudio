@@ -2,15 +2,15 @@
   "formato": 1,
   "producto": "Guardian Estudio",
   "canal": "estable",
-  "version": "0.1.0",
-  "numero": 1,
-  "publicado": "2026-12-02T21:43:35.754Z",
-  "vence": "2027-03-02T21:43:35.754Z",
+  "version": "0.1.1",
+  "numero": 2,
+  "publicado": "2026-12-03T18:05:43.231Z",
+  "vence": "2027-03-03T18:05:43.231Z",
   "retiradas": [],
   "paquete": {
-    "archivo": "oficina-0.1.0.tar.gz",
-    "bytes": 4776213,
-    "sha256": "4441933a92105323e3b6d78bacb886d9468d9e918e82e670b34504e76c44c650"
+    "archivo": "oficina-0.1.1.tar.gz",
+    "bytes": 4786530,
+    "sha256": "1ff3bf927dc49234311337d39fed3dc6dd20ef9c96a2ab7e1ad27f74e7d61e19"
   },
   "archivos": {
     "CREDITOS.md": {
@@ -20,6 +20,10 @@
     "LICENCIA.md": {
       "sha256": "58f79d40f3109d4bdc75eefb37708cfedb8cf572f949eed386f9f528daf5cd8d",
       "bytes": 4635
+    },
+    "NOVEDADES.md": {
+      "sha256": "2358d0aef5a01afa09d951b5cfeb116f393523e1af1a8e3cc293f4f58d4a2962",
+      "bytes": 818
     },
     "PRIVACIDAD.md": {
       "sha256": "ae3a6ddc8db412eba9d24eb459805365da8b30bc68813cba50a05119c183cf95",
@@ -42,12 +46,12 @@
       "bytes": 14562
     },
     "cuentas/autorizacion.mjs": {
-      "sha256": "cae484b6cb132376ff42f8e035f02185663c080cd222d336657cf9409c3f0a44",
-      "bytes": 17078
+      "sha256": "74101997cbcf1a5a875eb1f36985a51afcc8b0d884b34ecf3b166029f1fea5da",
+      "bytes": 19393
     },
     "cuentas/autorizar.mjs": {
-      "sha256": "a9f44368456a0b344ff331607b0a7bd931cb642a6586f73621e7351b91d2ee5c",
-      "bytes": 8931
+      "sha256": "c84bb19cb0dcd3728e593dd5780ba15d8ea78039194d7b07f29a8df9f0b880fa",
+      "bytes": 11188
     },
     "cuentas/bitacora.mjs": {
       "sha256": "09f840acf309d48f425700ea68cd6806c129ad622fe856a708dd913435197451",
@@ -62,8 +66,8 @@
       "bytes": 86890
     },
     "cuentas/conexiones.mjs": {
-      "sha256": "82cbd9cd9fad52ede976759185dd32d17f4fd9f4b93172a38a54c1698cc03929",
-      "bytes": 34784
+      "sha256": "2108b769e2dfd3459644bde08868f9d0a7a82ba7e762a5d2ce78c5878c778b99",
+      "bytes": 34803
     },
     "cuentas/convertir.mjs": {
       "sha256": "da47cd7f091a02a12069a2fe093a7e9fe438f06d5ec41775199d7bcf30600aa6",
@@ -78,8 +82,8 @@
       "bytes": 20196
     },
     "cuentas/formas.mjs": {
-      "sha256": "bafa9d032d31d3e296887e6eb9e3f3e915f6d24915ee726690239a658973292b",
-      "bytes": 11854
+      "sha256": "612864bd769689ea5cb3981e8609e1f74c6671301d72f1a1e3dbe40940a37f97",
+      "bytes": 12715
     },
     "cuentas/guardia.mjs": {
       "sha256": "0166eebcfa01fb60145dae03165c98ea997edd34bca91da476e4be108ebd2fb0",
@@ -110,8 +114,8 @@
       "bytes": 10055
     },
     "cuentas/orden.mjs": {
-      "sha256": "12bb82aba37985f2106546a166328419f8499fa41262ed7552ae51c565366d85",
-      "bytes": 24790
+      "sha256": "c3917bebea734ad61b5b726326afd541febf6b59f5d49750e9cfc82f9d29f40e",
+      "bytes": 25677
     },
     "cuentas/ordenes.json": {
       "sha256": "368a41cd3e10b64a60fca813c6c19c12b7917e7f5cf2b897e387a8cf4e904111",
@@ -150,12 +154,12 @@
       "bytes": 38224
     },
     "cuentas/redes/mcp.mjs": {
-      "sha256": "3e0e24276c398f15da1fb77705df26c002274312cfdc498a98f3b3c6ea15b2a1",
-      "bytes": 24251
+      "sha256": "f1146caf6c49e5c1328163910c7f4ec37869c895ad2c0064f94805f06fc6045f",
+      "bytes": 25690
     },
     "cuentas/redes/tiktok.mjs": {
-      "sha256": "bac304201899981a2479b8671100f174e5cb104214d07325c2ae3917c140b9b6",
-      "bytes": 39117
+      "sha256": "2a280040751fdd3c59ddb6994d78758dc5883a71bf018ea75a1f6b6c562e3a28",
+      "bytes": 40281
     },
     "cuentas/redes/youtube.mjs": {
       "sha256": "95da7c995f22d8405d0f212115f6f50ab4dc493dcfb2cf3166764cb2c507f41a",
@@ -186,8 +190,8 @@
       "bytes": 924
     },
     "instalador/descargas.json": {
-      "sha256": "aa2c46b4cbbbd34ef9b2a9d4585f8623a83c3630ce5c02a64c58f6594c28e765",
-      "bytes": 14621
+      "sha256": "88ef175a4cbea8fd9979e655adfeac8c69edd51d4a02b09938f564214e8a9ace",
+      "bytes": 16913
     },
     "instalador/empaquetar.mjs": {
       "sha256": "17f69aa3a9fbd36f570356cda2ef681b055b1bebbbcef43e6493e12188da2049",
@@ -542,16 +546,16 @@
       "bytes": 89743
     },
     "sistema/componentes.mjs": {
-      "sha256": "909f9ba4774504faa8c94eb8d49ab5175d4cc0318232bb27fe19fd4726734ff1",
-      "bytes": 91276
+      "sha256": "7f2b362e29208a47a7b5f8e871d58a361169ac4387dddf58e8d09c6c76af0182",
+      "bytes": 93011
     },
     "sistema/copias.mjs": {
       "sha256": "c035cc112d1ff55ceefb026f73e5eabab82f3309a9e7208d18caa0a326248fba",
       "bytes": 74619
     },
     "sistema/descargas.mjs": {
-      "sha256": "d4d9589e54399470388bbec3dd413c4d6d3cf539ec7e46aa004a901b8af666e0",
-      "bytes": 12801
+      "sha256": "15dbe35ae26b5a1d12fd2da341afe1bee2d858a413825446187d6d39785051fe",
+      "bytes": 21592
     },
     "sistema/desinstalar.mjs": {
       "sha256": "787c9a1501166dc33583c56bdecd681123d8ca00cfa4e82cace9fcf3a3dd7f57",
@@ -562,8 +566,8 @@
       "bytes": 57191
     },
     "sistema/instalar.mjs": {
-      "sha256": "90316c72f803a188ecebec4b09dc8f0d5d17f75f5d1f947e9c87e165c860f920",
-      "bytes": 30486
+      "sha256": "de401fe2dfb6fa9a244e893930ff06b90377ef286e4504caf2903e50d353c79c",
+      "bytes": 30830
     },
     "sistema/latido.mjs": {
       "sha256": "0c1153a24736e0a8c08bb339ccf64c132e22a3f5246b9ff02ab9030b072b170d",
@@ -662,8 +666,8 @@
       "bytes": 42310
     },
     "sistema/pagina/seguridad.mjs": {
-      "sha256": "9b26e39b5e762be84f724d338cad9f521e251b2c44b770581ae4a2e0f9561acc",
-      "bytes": 21927
+      "sha256": "d20ddee0c82627984ade043d545b6e3824b22898f36a3acf21c7c0d6a751a926",
+      "bytes": 21984
     },
     "sistema/pagina/sesiones.mjs": {
       "sha256": "c8badf6fe19e882042374fceab2b5cb11945192c923ecadd74b9d400c0d9948e",
@@ -686,7 +690,7 @@
       "bytes": 25473
     },
     "sistema/producto.json": {
-      "sha256": "0f0746c0e7ab46e9249a98c43d6b325f778f7d2b80f699eee0d3431806f63e7d",
+      "sha256": "bea5f461fd316b875373ed1e0b3034377a422f69f8206fc63ba3c71e9873ecf7",
       "bytes": 140
     },
     "sistema/puestos.json": {
@@ -702,8 +706,8 @@
       "bytes": 5607
     },
     "sistema/ruta.mjs": {
-      "sha256": "91a353c56c5cbce87f215f9e364f4c163c0a3899033a2601005ce299106af7ba",
-      "bytes": 27646
+      "sha256": "266c7542b7d214a4d8467675b8dfd00f1951b2f27cb9ef2bc471366dfaa3ae95",
+      "bytes": 27703
     },
     "sistema/rutinas/actualizar.mjs": {
       "sha256": "1d424d65292a9c8212b649523dd7c8c67ce0fe6499aca3f2f18474ed6a491402",
@@ -2218,7 +2222,18 @@
         "Makefile",
         "whisper.cpp"
       ],
-      "para": "SIN PROBAR EN UNA MAC. En una Mac, Whisper 1.5.5 es su código fuente y se compila con make (así lo hace @remotion/install-whisper-cpp 4.0.539: git clone, checkout v1.5.5 y make; el programa queda como «main»): falta el paso que lo compila. Medido bajándolo en Windows el 1 de diciembre de 2026"
+      "armar": {
+        "con": "make",
+        "objetivo": "main",
+        "deja": [
+          "main"
+        ],
+        "minutos": 30,
+        "si_falla": [
+          "WHISPER_NO_METAL=1"
+        ]
+      },
+      "para": "SIN PROBAR EN UNA MAC. En una Mac, Whisper 1.5.5 es su código fuente y se arma aquí, como lo hace @remotion/install-whisper-cpp 4.0.539 (git clone, checkout v1.5.5 y make): «armar» corre make main en la carpeta de paso y el programa queda como «main», que es lo que busca el editor de video. Necesita las herramientas de línea de comandos de Apple (si faltan, se abre su ventana y se dice). Si make falla, se intenta una vez sin la tarjeta gráfica (WHISPER_NO_METAL=1). Medido bajándolo en Windows el 1 de diciembre de 2026"
     },
     {
       "nombre": "whisper-cpp",
@@ -2250,7 +2265,18 @@
         "Makefile",
         "whisper.cpp"
       ],
-      "para": "SIN PROBAR EN UNA MAC. Como la de chip Apple: el código fuente, que se compila con make (falta el paso que lo compila)"
+      "armar": {
+        "con": "make",
+        "objetivo": "main",
+        "deja": [
+          "main"
+        ],
+        "minutos": 30,
+        "si_falla": [
+          "WHISPER_NO_METAL=1"
+        ]
+      },
+      "para": "SIN PROBAR EN UNA MAC. Como la de chip Apple: el código fuente, que se arma aquí con make main (el programa queda como «main»)"
     },
     {
       "nombre": "whisper-cpp",
@@ -2377,6 +2403,36 @@
         "chrome-win64/chrome.exe"
       ],
       "para": "es el Chrome for Testing que pide Puppeteer 24.40.0 (el editor de imágenes); si cambia la versión de Puppeteer del kit, hay que cambiar esta fila"
+    },
+    {
+      "nombre": "navegador-puppeteer",
+      "version": "146.0.7680.153",
+      "plataforma": "darwin-arm64",
+      "url": "https://storage.googleapis.com/chrome-for-testing-public/146.0.7680.153/mac-arm64/chrome-mac-arm64.zip",
+      "sha256": "81872a7f6ea110f0204bc859db9729bd990c165c338aae86950876e6133310f2",
+      "bytes": 176948506,
+      "tipo": "zip",
+      "quitar": 0,
+      "destino": "herramientas/puppeteer/chrome/mac_arm-146.0.7680.153",
+      "comprobar": [
+        "chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing"
+      ],
+      "para": "SIN PROBAR EN UNA MAC. El mismo Chrome for Testing de Windows (el que pide Puppeteer 24.40.0), en la carpeta donde Puppeteer lo busca en una Mac con chip Apple: <caché>/chrome/mac_arm-<versión>/chrome-mac-arm64/… (@puppeteer/browsers 2.13.0). Se abre con el tar de la Mac, que respeta sus enlaces y permisos. Medido bajándolo en Windows el 3 de diciembre de 2026"
+    },
+    {
+      "nombre": "navegador-puppeteer",
+      "version": "146.0.7680.153",
+      "plataforma": "darwin-x64",
+      "url": "https://storage.googleapis.com/chrome-for-testing-public/146.0.7680.153/mac-x64/chrome-mac-x64.zip",
+      "sha256": "4037af807fef612991cf01f4079755227b4e770efaaf95d0a4c4979b9d4dcd57",
+      "bytes": 186416876,
+      "tipo": "zip",
+      "quitar": 0,
+      "destino": "herramientas/puppeteer/chrome/mac-146.0.7680.153",
+      "comprobar": [
+        "chrome-mac-x64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing"
+      ],
+      "para": "SIN PROBAR EN UNA MAC. Como la de chip Apple, para una Mac con Intel: <caché>/chrome/mac-<versión>/chrome-mac-x64/…. Medido bajándolo en Windows el 3 de diciembre de 2026"
     },
     {
       "nombre": "librerias-nucleo",
