@@ -48,7 +48,7 @@ main() {
   ORIGEN_FIJO='https://go-digitals.github.io/guardian-estudio'
   LLAVES_RAIZ='5OPoZXa38HZuQEXa5COZQLS81XjG+drdb+VMOc1l50M=,N1PAvkh4SWgqGua9pize4z3pGG+zfPKtXJwZlP7FNHs='
   AUTORIZACION_MINIMA='1'
-  MINIMO_NUMERO='2'
+  MINIMO_NUMERO='3'
   RETIRADAS=''
   NODE_VERSION='24.22.3'
   PASO=''

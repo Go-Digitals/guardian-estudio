@@ -2,15 +2,15 @@
   "formato": 1,
   "producto": "Guardian Estudio",
   "canal": "estable",
-  "version": "0.1.1",
-  "numero": 2,
-  "publicado": "2026-12-03T18:05:43.231Z",
-  "vence": "2027-03-03T18:05:43.231Z",
+  "version": "0.1.2",
+  "numero": 3,
+  "publicado": "2026-12-03T19:54:10.672Z",
+  "vence": "2027-03-03T19:54:10.672Z",
   "retiradas": [],
   "paquete": {
-    "archivo": "oficina-0.1.1.tar.gz",
-    "bytes": 4786530,
-    "sha256": "1ff3bf927dc49234311337d39fed3dc6dd20ef9c96a2ab7e1ad27f74e7d61e19"
+    "archivo": "oficina-0.1.2.tar.gz",
+    "bytes": 4787492,
+    "sha256": "6343158c4bbf2ae99ec60057885bc322968e92067525eb282624a3da1dfbf60f"
   },
   "archivos": {
     "CREDITOS.md": {
@@ -22,8 +22,8 @@
       "bytes": 4635
     },
     "NOVEDADES.md": {
-      "sha256": "2358d0aef5a01afa09d951b5cfeb116f393523e1af1a8e3cc293f4f58d4a2962",
-      "bytes": 818
+      "sha256": "58255797b90c1c2e2f3cae36a55cd57851cd536fc2c72300e675101f6c263e68",
+      "bytes": 283
     },
     "PRIVACIDAD.md": {
       "sha256": "ae3a6ddc8db412eba9d24eb459805365da8b30bc68813cba50a05119c183cf95",
@@ -306,12 +306,12 @@
       "bytes": 5176
     },
     "oficina/casa.css": {
-      "sha256": "5fe87b7ba5adab72bfd922618ffdc2c8df4eed51b3d1e7753c9fd7b7cf5d6943",
-      "bytes": 7101
+      "sha256": "8c9172ab349050d6d7433ad39ed51eb1ec275790bb7ccbc7eed5ea88e5b4cce5",
+      "bytes": 8307
     },
     "oficina/casa.html": {
-      "sha256": "6576b3b2a0efdd43c5e0433cdc91698405b21b52f5177eea6e3216e66cb1441b",
-      "bytes": 7137
+      "sha256": "d3b41e6342641aa0930fa087f286ee859b855e4d87ff3ce4872297a24bd7a0d3",
+      "bytes": 7227
     },
     "oficina/datos/fichas.js": {
       "sha256": "96a931646e095bbb77dbe6f0a5ee49de784d58ef4949dbda31a17e86296f153f",
@@ -358,8 +358,8 @@
       "bytes": 1142
     },
     "oficina/pagina/arranque.js": {
-      "sha256": "742b6411636aa22bd5e3a4e17f1a0a432230fe4b089a87240af08b001e8ac641",
-      "bytes": 13862
+      "sha256": "b89210e16582276d606d34fee45e74d23ca1617b9b7fa6246771baf40d8f4680",
+      "bytes": 14267
     },
     "oficina/pagina/barra.js": {
       "sha256": "3bd4f648a7bc4c63c9ec7bc99ab6a7d7b3204a34172d905a4dbd041bd8a819df",
@@ -374,8 +374,8 @@
       "bytes": 6245
     },
     "oficina/pagina/cuentas.js": {
-      "sha256": "88ad3acdc35fa3f5e25d41851a298f46dc3177a370649d15ec5d49706497a5ca",
-      "bytes": 3267
+      "sha256": "666d0aecd5ae390b5b59e33c898e3543d0bb17234a84fe3ef973dbcaa0a6d701",
+      "bytes": 3425
     },
     "oficina/pagina/escena3d.js": {
       "sha256": "e295458e00d66ea90acbef601e4ef608503b61b96bf3f6959018add46e6b4702",
@@ -602,8 +602,8 @@
       "bytes": 5441
     },
     "sistema/pagina/arranque.mjs": {
-      "sha256": "373a6b415dc03b285a3e005b9802f463a6329a9fb6e26cd9d563c288e18d55bd",
-      "bytes": 16206
+      "sha256": "ae4bb2c7fe494d5a1387e9ff9018799ab1b6b79d8f79d1285aaa8d1ad2026918",
+      "bytes": 16772
     },
     "sistema/pagina/avisos.mjs": {
       "sha256": "0b3e215eeb70bcfc87d2bdb5422ef36fa76bce00dfe2c01cb1a1ee48f6422d20",
@@ -690,7 +690,7 @@
       "bytes": 25473
     },
     "sistema/producto.json": {
-      "sha256": "bea5f461fd316b875373ed1e0b3034377a422f69f8206fc63ba3c71e9873ecf7",
+      "sha256": "cb1ae29beb14b187c36fd72e120ec87efc0c1cf68b28cc9947b380022b68d1f4",
       "bytes": 140
     },
     "sistema/puestos.json": {
