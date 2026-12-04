@@ -2,32 +2,32 @@
   "formato": 1,
   "producto": "Guardian Estudio",
   "canal": "estable",
-  "version": "0.1.2",
-  "numero": 3,
-  "publicado": "2026-12-03T19:54:10.672Z",
-  "vence": "2027-03-03T19:54:10.672Z",
+  "version": "0.1.3",
+  "numero": 4,
+  "publicado": "2026-12-04T19:43:25.579Z",
+  "vence": "2027-03-04T19:43:25.579Z",
   "retiradas": [],
   "paquete": {
-    "archivo": "oficina-0.1.2.tar.gz",
-    "bytes": 4787492,
-    "sha256": "6343158c4bbf2ae99ec60057885bc322968e92067525eb282624a3da1dfbf60f"
+    "archivo": "oficina-0.1.3.tar.gz",
+    "bytes": 4971375,
+    "sha256": "df13518b90b66fdcb22b74580d26f2cee494c2f90dba33b33ff45d4d70eab298"
   },
   "archivos": {
     "CREDITOS.md": {
-      "sha256": "0da58c35ea232197cc8e9e4467bd8b4c2b650760e8583374c61b5ee1c5700182",
-      "bytes": 11153
+      "sha256": "2f900393665b7eb5a6e4c620a1e420f3ed0971d0e57b8412ccd7b442e61ba63b",
+      "bytes": 12090
     },
     "LICENCIA.md": {
       "sha256": "58f79d40f3109d4bdc75eefb37708cfedb8cf572f949eed386f9f528daf5cd8d",
       "bytes": 4635
     },
     "NOVEDADES.md": {
-      "sha256": "58255797b90c1c2e2f3cae36a55cd57851cd536fc2c72300e675101f6c263e68",
-      "bytes": 283
+      "sha256": "30274e4e62a2ca97f598ebc81b162f8acba4837cbf339bd235499a57acf698ab",
+      "bytes": 1944
     },
     "PRIVACIDAD.md": {
-      "sha256": "ae3a6ddc8db412eba9d24eb459805365da8b30bc68813cba50a05119c183cf95",
-      "bytes": 13613
+      "sha256": "3370c9bc7c3152256de909631bc0acf0aaf909ae2cb3d70b6295b1584a216ab7",
+      "bytes": 13977
     },
     "arranque/arranque.mjs": {
       "sha256": "da6f4afe60e1a586e0a42e88551e18098243b317565d0b8aee1fc36ac87ac7fc",
@@ -58,80 +58,80 @@
       "bytes": 15977
     },
     "cuentas/borrar-youtube.mjs": {
-      "sha256": "a80174f1c9b7db499955f88430f8ca17c57dca1f0f3ba7c17beb6a8373277995",
-      "bytes": 19631
+      "sha256": "4271f52427cedc6032f4be1238a35fb565e2bd452cca88efe408cd8a90d1fed5",
+      "bytes": 20098
     },
     "cuentas/comentarios.mjs": {
-      "sha256": "be301ae675661fdca13d536cd810811dd071f979924ebb2a72ce6a486916dddd",
-      "bytes": 86890
+      "sha256": "9ca580544707450380c62a20b6b5f27241f1232e351c95122612c60eb70b37ba",
+      "bytes": 88219
     },
     "cuentas/conexiones.mjs": {
       "sha256": "2108b769e2dfd3459644bde08868f9d0a7a82ba7e762a5d2ce78c5878c778b99",
       "bytes": 34803
     },
     "cuentas/convertir.mjs": {
-      "sha256": "da47cd7f091a02a12069a2fe093a7e9fe438f06d5ec41775199d7bcf30600aa6",
-      "bytes": 23709
+      "sha256": "91ea08f6831c3c65b75985bcdf89b9c383c5f39f9dd9f7d91c94d914701a8316",
+      "bytes": 23715
     },
     "cuentas/desconectar.mjs": {
       "sha256": "6a2e2d2e7dfa96317fcf2bb33a1f9d65c61b6622b47d9a39fe0e73ebc27081be",
       "bytes": 19339
     },
     "cuentas/falta.mjs": {
-      "sha256": "c5f6c7cdea1ac2c75bae2945a3055c5d5cfce80955eece987f93e7033acec45b",
-      "bytes": 20196
+      "sha256": "3f65874b3d69861d358d2c2f494f95838ab77ef7cfe5e0e9992259f732bd512a",
+      "bytes": 20759
     },
     "cuentas/formas.mjs": {
       "sha256": "612864bd769689ea5cb3981e8609e1f74c6671301d72f1a1e3dbe40940a37f97",
       "bytes": 12715
     },
     "cuentas/guardia.mjs": {
-      "sha256": "0166eebcfa01fb60145dae03165c98ea997edd34bca91da476e4be108ebd2fb0",
-      "bytes": 27660
+      "sha256": "7edab2fc6693988cec0ba9d1ff3cba05a8d124acde60052dc7e2947ee9b7f5bb",
+      "bytes": 27669
     },
     "cuentas/guias.mjs": {
-      "sha256": "5b8af33d4b849e3baf0f515e23522596367bcfb1af56a195ce924d1fb6da60e5",
-      "bytes": 34541
+      "sha256": "ec0756859f6a0c28ddd3546948b412241f5642548951fe926994f0b248db0649",
+      "bytes": 35878
     },
     "cuentas/guias/instagram.json": {
-      "sha256": "a6ab2bef0083ae1be661b3080ffc4b1c6d1acf2938653a0f0278d0d17bbd41c9",
-      "bytes": 17343
+      "sha256": "62ecfbb1abbf85825864bcfda0c3f2e9969147e0e0c464605c92f2c15c157386",
+      "bytes": 23589
     },
     "cuentas/guias/tiktok.json": {
-      "sha256": "d245b4c4622d3782fe4e0180c28e41299f89d91e34d2fcd93d8b9330a0f41466",
-      "bytes": 4005
+      "sha256": "6f757ab28198d827c31608d79f42b450d9f4347577c5a72181aa01bc5d812ffa",
+      "bytes": 4058
     },
     "cuentas/guias/youtube.json": {
-      "sha256": "e690767fc43db6bf7233ea3b9a9975e36aec29a74142fac7418dcb9c87a7ac15",
-      "bytes": 13827
+      "sha256": "4a8011b3368d4cd8d657215b554afc61ce30bc5a7cc5cd3c90e978ce2fa4cdd3",
+      "bytes": 14188
     },
     "cuentas/lector.mjs": {
-      "sha256": "ca77b5b5e23a579aad6065b9ac975afcb94dd535a52385a57685f10985ffb2c1",
-      "bytes": 44853
+      "sha256": "8795fb052e2b8e5be7797f6c799d96bae8c9f73caa15c24d8ab26fcddd2331a5",
+      "bytes": 59625
     },
     "cuentas/marcas.mjs": {
       "sha256": "f20398799223ee57df4cbf0cf9e58a43471d8d979920bed4748aa32e3d493fba",
       "bytes": 10055
     },
     "cuentas/orden.mjs": {
-      "sha256": "c3917bebea734ad61b5b726326afd541febf6b59f5d49750e9cfc82f9d29f40e",
-      "bytes": 25677
+      "sha256": "c794f36607cdfb567beeee71cd32ae07673b21b7664af27057cdf53dbed28e62",
+      "bytes": 26103
     },
     "cuentas/ordenes.json": {
       "sha256": "368a41cd3e10b64a60fca813c6c19c12b7917e7f5cf2b897e387a8cf4e904111",
       "bytes": 803
     },
     "cuentas/pagina.mjs": {
-      "sha256": "ab4f3d9bc557bc3a89b076bbebeeaa9e792d28bbd25f59858a53d7e25e2a696e",
-      "bytes": 48930
+      "sha256": "2dc1faeb4a8f4bded27a62ab4333aa6b8b580766bd471de35712f4314af55050",
+      "bytes": 49764
     },
     "cuentas/pagina/cuentas.css": {
-      "sha256": "e9e205437c8f0179ff52fc33f67e274996b27fdaab51d64c8fe566619d12c3e9",
-      "bytes": 10164
+      "sha256": "b0a943a522f7da0db7e67b5230743bd46668d2779d63b4155b9364a91e1ecaca",
+      "bytes": 10216
     },
     "cuentas/pagina/cuentas.js": {
-      "sha256": "810cfb0bbd1763c33ae0e476aa18a6b56234cfc3be689679ccb37a8946e9de25",
-      "bytes": 38133
+      "sha256": "081beed58469a63c2f84b83757afaac365c338cd7c00f4023f5a491301cd18b0",
+      "bytes": 39120
     },
     "cuentas/pagina/index.html": {
       "sha256": "24369c5850414ab96fc68ccf0bfffb35fd5a8d6dd098c52b66d7cdcdbc089aba",
@@ -142,36 +142,36 @@
       "bytes": 14660
     },
     "cuentas/red.mjs": {
-      "sha256": "dfe8ff480d8717f78f7323e5d4533136f950f2cd6847e7604d01d25b874e90cb",
-      "bytes": 24981
+      "sha256": "3cf57b4bf7391064540ae3c3075c51e71061d7d771e6044dd636b00cd3f72cac",
+      "bytes": 25253
     },
     "cuentas/redes/index.mjs": {
-      "sha256": "d9f3a1ba6ac4b752357afc6811ce5746f3ecb407a69a7c49b161d652b23147ea",
-      "bytes": 9312
+      "sha256": "9d9fb48fad7055f81dcaefa9762e0facf866e2106024ab0be9e8ac996c062c5e",
+      "bytes": 9821
     },
     "cuentas/redes/instagram.mjs": {
-      "sha256": "9b34a0319ba8d39909f94f583ba1a1f6a64912c01dc6c5d4a6f6f283ef4ff919",
-      "bytes": 38224
+      "sha256": "536bf43102c31b28889958d63213c1811886f83e6be22de0562beee33e8177a5",
+      "bytes": 51120
     },
     "cuentas/redes/mcp.mjs": {
       "sha256": "f1146caf6c49e5c1328163910c7f4ec37869c895ad2c0064f94805f06fc6045f",
       "bytes": 25690
     },
     "cuentas/redes/tiktok.mjs": {
-      "sha256": "2a280040751fdd3c59ddb6994d78758dc5883a71bf018ea75a1f6b6c562e3a28",
-      "bytes": 40281
+      "sha256": "7df583e0433e430d7bf6ce1f20614cdab507113cd2e8fff1b29447f773cf3e73",
+      "bytes": 44807
     },
     "cuentas/redes/youtube.mjs": {
-      "sha256": "95da7c995f22d8405d0f212115f6f50ab4dc493dcfb2cf3166764cb2c507f41a",
-      "bytes": 46119
+      "sha256": "f8a878abaa1de296cdaa6d3f70c53e4456dab0798166335f6377f9eeac285a67",
+      "bytes": 50731
     },
     "cuentas/rutina.mjs": {
-      "sha256": "42d95882b8fc5ab30e960cce9a22c4bb19cd0e28466946edb61a9478a8387c85",
-      "bytes": 10510
+      "sha256": "77fff7bf2bc814eec4537ec4a3de2ea719c5caf8f95f739a0f56c5cdf984aaf5",
+      "bytes": 13036
     },
     "cuentas/textos.mjs": {
-      "sha256": "b5fe7924c6a7e9776b032c8bf776afdfef51923b0061b2c808d5a417bcf5a736",
-      "bytes": 29665
+      "sha256": "1aa6ad739f90c6c9381ea4ec631924b7e62a4cb2a83a1697b8d281115417db2d",
+      "bytes": 30511
     },
     "hacer.mjs": {
       "sha256": "63e5dcc678217c744da55adc53032040cc1b33083ee8a3e844e5a71b531f7f34",
@@ -306,8 +306,8 @@
       "bytes": 5176
     },
     "oficina/casa.css": {
-      "sha256": "8c9172ab349050d6d7433ad39ed51eb1ec275790bb7ccbc7eed5ea88e5b4cce5",
-      "bytes": 8307
+      "sha256": "492d081ed7e85ae440cab7139b1e4e7d01e851c41fa66d5b9914bb1879b16eab",
+      "bytes": 9594
     },
     "oficina/casa.html": {
       "sha256": "d3b41e6342641aa0930fa087f286ee859b855e4d87ff3ce4872297a24bd7a0d3",
@@ -326,12 +326,12 @@
       "bytes": 6710
     },
     "oficina/escena.css": {
-      "sha256": "e3e859c6ce793b0c26aa01351a6e864158b16ac4b1c3dd3ed77e9b2b443c6844",
-      "bytes": 18023
+      "sha256": "54fb082c78e3a95e3e577ada9969ba5c209fd9b30394274b2cd708282900f26c",
+      "bytes": 22212
     },
     "oficina/estilo.css": {
-      "sha256": "32fe231bcb4147cac6d55dd9e007f543519e8b999116b1bb04ab6b0fe3df43ec",
-      "bytes": 23548
+      "sha256": "83033cf2e644f9ed6200187091aa05920d73c7637f3db35db2222c877c2f63e9",
+      "bytes": 25349
     },
     "oficina/logica/calidad.js": {
       "sha256": "ba97e9f2e9e522167659c9e31e4320ff0ff3155cf12d57ecd957e90a3c047c78",
@@ -378,8 +378,8 @@
       "bytes": 3425
     },
     "oficina/pagina/escena3d.js": {
-      "sha256": "e295458e00d66ea90acbef601e4ef608503b61b96bf3f6959018add46e6b4702",
-      "bytes": 21953
+      "sha256": "7b6b644d4a02bd553189caa9e93edd9d7d6bc96f33eca91f0d126956665b884f",
+      "bytes": 21923
     },
     "oficina/pagina/franja.js": {
       "sha256": "6f4800771e9f0744ed04dfdc42cd9a49e494521caa3ddf42fc4b45cb659c78d6",
@@ -398,8 +398,8 @@
       "bytes": 6031
     },
     "oficina/pagina/panel.js": {
-      "sha256": "46f2313004b6dab59eea258e68df95a04c9961d908a3c89ae7a81911f8ed5180",
-      "bytes": 28416
+      "sha256": "568a257e82d8b2c6ad1ae8912182026f08d107babc59d978f68ad4c7f55ba326",
+      "bytes": 29121
     },
     "oficina/pagina/personajes.js": {
       "sha256": "bcd737e8060c80d683e9318138b17411eca38b3e97dc970083362b05a0c06a86",
@@ -410,8 +410,8 @@
       "bytes": 10434
     },
     "oficina/pagina/placas.js": {
-      "sha256": "37236134e914c7c01f5a8a03ef7ffad847797fa4ec68f6561b6b5dcf4c0f6b48",
-      "bytes": 11512
+      "sha256": "ae693e157c82110770b569ba9ecd122af9a8e99a58d953a168c982d9bf9b24cb",
+      "bytes": 11503
     },
     "oficina/pagina/retrato.js": {
       "sha256": "e3ffa04ce78c4bdaa64a42f2cbdd801419298d8f511f314facd58b22eee9025e",
@@ -426,8 +426,8 @@
       "bytes": 20568
     },
     "oficina/pagina/sencilla.js": {
-      "sha256": "31ad60d3a22a193ba4e164fb45338ec2c50385e97faf6a463b864a0280e11f0d",
-      "bytes": 4963
+      "sha256": "8c202be03d68ba791abd331e6c779e5599de16c9915c3d3a6d6c4c45fa31015d",
+      "bytes": 4954
     },
     "oficina/pagina/sinterminal.js": {
       "sha256": "a7f932856d7717e8519895804e155ce9322c671576e4ba6788c07d82378f6759",
@@ -442,8 +442,8 @@
       "bytes": 6945
     },
     "oficina/semana.css": {
-      "sha256": "06c5994437e7ed07538c679bc0b2be61778f41bd806fc13ed45cc85033a2c670",
-      "bytes": 10475
+      "sha256": "ded35d7a26cffe651ca4591a3f499406449218507d529ec6a20231aff717b2d2",
+      "bytes": 10556
     },
     "oficina/tres/actores.js": {
       "sha256": "5fe988f7bad71ff2da8977d8aa00004a409766924f8f4ef027f8ab859b03edd2",
@@ -462,12 +462,12 @@
       "bytes": 9364
     },
     "oficina/tres/casa.js": {
-      "sha256": "781cd1f966264ea93c925cbcad5e8f86bb7a879fab101ca368d5cfe5f70912ad",
-      "bytes": 30541
+      "sha256": "5a00bc7802ecea1ff5ea79de783d4cae344a8d7e6e972a6df801810b6e2d317b",
+      "bytes": 32018
     },
     "oficina/tres/escena.js": {
-      "sha256": "832079801e6ff7df7d08350fc78a162b7428213f7a9df17fd3bb2a6537b2925d",
-      "bytes": 51433
+      "sha256": "308723a22900298594707da47a5878538eb8cc9a74c5cb4bfbc2a26c81fd2d0a",
+      "bytes": 54403
     },
     "oficina/tres/obrero.js": {
       "sha256": "00c28c83af542cefdf7e7c0dfda3e43d907b827258b2600a558cf03097f3f014",
@@ -486,7 +486,7 @@
       "bytes": 8381
     },
     "oficina/tres/tableros.js": {
-      "sha256": "bdba062b42f764dd45ee08a49b4653db863d7deb7179a39b998d58832d94949b",
+      "sha256": "bc1ab80b9741e08528c3d13527993ff0666349ceb9e40cf96da84ea68c0c410b",
       "bytes": 7496
     },
     "oficina/util.js": {
@@ -562,12 +562,12 @@
       "bytes": 32895
     },
     "sistema/diagnostico.mjs": {
-      "sha256": "8c28129cedc1a6e1d67631e90684b06d278f91f6718156a56a0455b74a19feb9",
-      "bytes": 57191
+      "sha256": "9063d8cb88f7881e6a57e57c180f9c27f92a2722ff94c7f67dedafbccb8b8f91",
+      "bytes": 62097
     },
     "sistema/instalar.mjs": {
-      "sha256": "de401fe2dfb6fa9a244e893930ff06b90377ef286e4504caf2903e50d353c79c",
-      "bytes": 30830
+      "sha256": "8ae17c107dffffdb5697da42c416329a314784de66719c7428ca861ce2e2546b",
+      "bytes": 33184
     },
     "sistema/latido.mjs": {
       "sha256": "0c1153a24736e0a8c08bb339ccf64c132e22a3f5246b9ff02ab9030b072b170d",
@@ -590,8 +590,8 @@
       "bytes": 1046
     },
     "sistema/ordenes-mantenimiento.json": {
-      "sha256": "6b19a917ae2b017e5977c12660e4521f93b2a5aecc778e00ea6e7a805dbe4318",
-      "bytes": 2252
+      "sha256": "3c63341ebe0d4ee4a80f366b77d82e135c7d19369ba01b84cc053823300817d6",
+      "bytes": 2441
     },
     "sistema/ordenes.json": {
       "sha256": "ec0a08c1917370eb0434943e071e9275ae416ba414ebd900440ca3a07975514c",
@@ -602,24 +602,24 @@
       "bytes": 5441
     },
     "sistema/pagina/arranque.mjs": {
-      "sha256": "ae4bb2c7fe494d5a1387e9ff9018799ab1b6b79d8f79d1285aaa8d1ad2026918",
-      "bytes": 16772
+      "sha256": "02b5047cfe5357b8513865c674302fe2a4e1921e8f761bbc97a0e81771c42cd2",
+      "bytes": 16788
     },
     "sistema/pagina/avisos.mjs": {
       "sha256": "0b3e215eeb70bcfc87d2bdb5422ef36fa76bce00dfe2c01cb1a1ee48f6422d20",
       "bytes": 6683
     },
     "sistema/pagina/ayudas.mjs": {
-      "sha256": "f3ba5f185976f6508172975b5ef5c26c14bb4fccf56cdd276a3594d0c5aef835",
-      "bytes": 14753
+      "sha256": "193678e6bb6fe0f0fbbd1a17f1ff8997fbc30c89cea29f745dc84696316131b3",
+      "bytes": 15547
     },
     "sistema/pagina/estado.mjs": {
       "sha256": "a5d13947ae325de68bb148bc42f6b1385081a495fdd90168c4323fc01c2eac62",
       "bytes": 28551
     },
     "sistema/pagina/estratega.mjs": {
-      "sha256": "660042b55a8ebd4b0f2b6067323481373661492dbe3187e36b47f4a6cf9b0033",
-      "bytes": 24792
+      "sha256": "846c60febb6f810a8ad77c2c7bb807f1bf4c90b3fdb220006387fd5cca380cca",
+      "bytes": 24808
     },
     "sistema/pagina/franja.mjs": {
       "sha256": "865c50a807ebb6a9ffa8f56ab50b326508c98e26a87f0b3211fa5f527ad2c564",
@@ -638,8 +638,8 @@
       "bytes": 3288
     },
     "sistema/pagina/lo-que-ya-se.mjs": {
-      "sha256": "74038e46fadd37eb56f677d6a963aa622a7b0e85d31a47b9f291d8ae90fc2474",
-      "bytes": 6304
+      "sha256": "2d474fe7cfb82788d17d87884294164a8e60ac4728b80d8e7e7a348094c19215",
+      "bytes": 6736
     },
     "sistema/pagina/markdown.mjs": {
       "sha256": "35863be92d09237e1f284a824f0b36009ed91086a3dc76ccbf37c03626ac665d",
@@ -654,16 +654,16 @@
       "bytes": 8786
     },
     "sistema/pagina/rutas.mjs": {
-      "sha256": "2488444f2d48433c3ce759097cd36636f0657af96fed012c8c2764256d730a00",
-      "bytes": 14367
+      "sha256": "fa555d24ed61800c7adb16552b7815611fe30af023ccfeadbbf0aa31e891ece8",
+      "bytes": 14582
     },
     "sistema/pagina/rutina-casa.mjs": {
       "sha256": "b03ff362aa12c6e3c10c28004b0a529579dd93df7f9a00fac880934911fc76ed",
       "bytes": 5627
     },
     "sistema/pagina/salas.mjs": {
-      "sha256": "e7ac19d3118cd082ddb1ca8f2ef2b20e92b23752b9ef427145535bfc40e84494",
-      "bytes": 42310
+      "sha256": "1678d2261d7e547e089597445f6d36cf5cc9e373efb3e2a27b0718a65523e5df",
+      "bytes": 43184
     },
     "sistema/pagina/seguridad.mjs": {
       "sha256": "d20ddee0c82627984ade043d545b6e3824b22898f36a3acf21c7c0d6a751a926",
@@ -690,16 +690,20 @@
       "bytes": 25473
     },
     "sistema/producto.json": {
-      "sha256": "cb1ae29beb14b187c36fd72e120ec87efc0c1cf68b28cc9947b380022b68d1f4",
+      "sha256": "6192f7dd6a471f508b29dbe1aaa40b48cd98d5808278d6ad7a1ec6740c643d6f",
       "bytes": 140
     },
     "sistema/puestos.json": {
       "sha256": "48aeaf3074ea0fc3b034e87dd0fa930597722ec7925c250801a8437d4bd15ee2",
       "bytes": 483
     },
+    "sistema/reabrir-claude.mjs": {
+      "sha256": "70c7e07076634bd0fdac0a7991d60df44583a4c63d212f8d59e5af9b42afa40e",
+      "bytes": 2950
+    },
     "sistema/reparar.mjs": {
-      "sha256": "c75b029c5b8c00ce78e21b473b24fcee1e798d2fea6f0dd7a1fb6ea60f10cf85",
-      "bytes": 7886
+      "sha256": "46e4d2d41142866911cc38e2d7efb1dfccb6f58e647836b6795a934c12d772a1",
+      "bytes": 8770
     },
     "sistema/revisar-modulos.mjs": {
       "sha256": "dad47b24efb0f3bbce021ff071e1e720bd5c96f40eec81a60333fb303177ad51",
@@ -750,15 +754,15 @@
       "bytes": 47347
     },
     "sistemas/editor-de-imagenes/generar/exportar-kit.js": {
-      "sha256": "8083339c6ca6ee3db774b42d1319b2f0d73c4b45cf9a7620c9b24beb946391d5",
-      "bytes": 14074
+      "sha256": "fdb5897ce5cb95d33e6352abd2c8a22af562160350b3bb7dad55ca3d741f98ee",
+      "bytes": 14233
     },
     "sistemas/editor-de-imagenes/generar/exportar.mjs": {
       "sha256": "8bf4394e1920d1fe3abe21137432355a80dd6ff1fadfac7e95d2f1134c137579",
       "bytes": 10476
     },
     "sistemas/editor-de-imagenes/generar/huellas.json": {
-      "sha256": "de77da1064a5c575e914bbafb63bb5466793c530716a9c84ca35d32de4d6c478",
+      "sha256": "d19e31c3a4986b40a48b41147848223142df0130ab3f46f9b26be33b05bf4364",
       "bytes": 349
     },
     "sistemas/editor-de-imagenes/generar/huellas.mjs": {
@@ -786,8 +790,8 @@
       "bytes": 1536
     },
     "sistemas/editor-de-imagenes/programa/.claude/commands/bienvenida.md": {
-      "sha256": "bfaab8a759cf7583c464592b54c581938569bc0a8d8edbf427e193dca929cf73",
-      "bytes": 10317
+      "sha256": "d7de03f98783bb43f5e68e3d31142a97bbea7446bae0f2686628bec6d8016ca7",
+      "bytes": 10940
     },
     "sistemas/editor-de-imagenes/programa/.claude/skills/evaluador-de-ganchos/SKILL.md": {
       "sha256": "92a934908a3098a72973419f87b643c9c445fff37d952687e9aef3332a9ea364",
@@ -810,24 +814,24 @@
       "bytes": 662
     },
     "sistemas/editor-de-imagenes/programa/REGLAS-CARRUSELES.md": {
-      "sha256": "0532663825872f2707279054c3166b1e955bd36d26e4c0709b72464328837d0e",
-      "bytes": 18401
+      "sha256": "18eba683ad689e47aa15cbf1c4f629ba6ffdf60c9b93ffd82e72735884bc31e6",
+      "bytes": 19749
     },
     "sistemas/editor-de-imagenes/programa/herramientas/LEEME.md": {
       "sha256": "34d60ab966cec7b8c2f85abbba8a7fcaf6010a90dcf9c97f2c99a6bf409b6e17",
       "bytes": 10040
     },
     "sistemas/editor-de-imagenes/programa/herramientas/armar.js": {
-      "sha256": "4a45045c1294644ca25f45092858df20a51d6c2034759bf3c6a0a1721d318ba9",
-      "bytes": 7851
+      "sha256": "9f1f1a0d226fd5c004a08656c7acd5ee1c1ef22cdf9b2c56e1f0649ac6744663",
+      "bytes": 7875
     },
     "sistemas/editor-de-imagenes/programa/herramientas/composite.js": {
       "sha256": "871133059ca47bdb178351ba9afb91d561778ddf17fd1da4aeb19a26e6aa4d19",
       "bytes": 10767
     },
     "sistemas/editor-de-imagenes/programa/herramientas/comun.js": {
-      "sha256": "021b7d35f28253b790577c753f5d4bc35f1f6df8e2b3c996d1b7d8efd90070ac",
-      "bytes": 10389
+      "sha256": "1560eae3c7cd7fe7f7afa3302edb996ed16180ee1a984d9c88e66e78f8a72d76",
+      "bytes": 13015
     },
     "sistemas/editor-de-imagenes/programa/herramientas/cutout.js": {
       "sha256": "a5818648336f9439be90abbf9f8a2b8d84d45ddbb54d2047382ebc866fdda10c",
@@ -838,8 +842,8 @@
       "bytes": 2945
     },
     "sistemas/editor-de-imagenes/programa/herramientas/exportar.js": {
-      "sha256": "559d0e987f6e49244abac98e11dacbf0ab2b77cd0e6b4e5fc7ba7a329644fdc2",
-      "bytes": 26644
+      "sha256": "8862099ceca3d841501fcb4114c683208cba41d1b9711a3b22ec448c0e8c93f2",
+      "bytes": 26803
     },
     "sistemas/editor-de-imagenes/programa/herramientas/frame.js": {
       "sha256": "523277a2adcd64c1eedec5a20da17e2cc2c599381ce56779846414905fb9129f",
@@ -854,8 +858,8 @@
       "bytes": 2181
     },
     "sistemas/editor-de-imagenes/programa/herramientas/marca.js": {
-      "sha256": "3428ba643ae28f403c825a2d1d166c332391cc3bed6d8f0c66fb1ff4d8a2f316",
-      "bytes": 7834
+      "sha256": "2ff0dc61774e32278ad7da544fa2f921d0ffcd593bdf493034e8a5f7baf2b807",
+      "bytes": 8286
     },
     "sistemas/editor-de-imagenes/programa/herramientas/prueba/fondo-prueba.jpg": {
       "sha256": "5dc9768e8d50e3ed60dacc015d8ecdf578717353213c79888c90f48b61e21e7c",
@@ -866,20 +870,20 @@
       "bytes": 27633
     },
     "sistemas/editor-de-imagenes/programa/herramientas/prueba/probar.js": {
-      "sha256": "4a3bca54457cb1f31e59a5efc71fbeb990739da16d18f1bf78c7e806cf6ed880",
-      "bytes": 19435
+      "sha256": "478fb69faac53614239563d0834e2c6c958a5af050c5ddbf67594f9166b8bda1",
+      "bytes": 20035
     },
     "sistemas/editor-de-imagenes/programa/herramientas/prueba/receta-prueba.json": {
       "sha256": "960edc6806bf3f53bd9ef5dbe2cda016af3b8ea60777e50d09f3e19e215eedd5",
       "bytes": 373
     },
     "sistemas/editor-de-imagenes/programa/herramientas/render.js": {
-      "sha256": "7668eb35ef9d990e378cf9f168339198a587259e767b479f3c56e86d1c1bb673",
-      "bytes": 8789
+      "sha256": "b0e2cf479135117e4a3008eb36ed9d34f5afbba81ffb64a623b5192c3efdd3df",
+      "bytes": 8868
     },
     "sistemas/editor-de-imagenes/programa/herramientas/style.js": {
-      "sha256": "1d9436ce25472383b2a0083a763bef4b377a382ffaade7d6392496cbe2d80c94",
-      "bytes": 12321
+      "sha256": "4f97ba91ab14271545181887a09b6af4f6dc452c2817b4a75555d1c2ece70cde",
+      "bytes": 13306
     },
     "sistemas/editor-de-imagenes/programa/herramientas/upload.js": {
       "sha256": "9897cedf671c1fc8a2afee1b4fd1845b6d0fe1e80b4303021d427d45b0fa86ed",
@@ -945,6 +949,10 @@
       "sha256": "2e7d407066075a93111b4b6271eac59704da2f753dd970ca4872070d424b2c47",
       "bytes": 880
     },
+    "sistemas/editor-de-video/generar/sonidos.mjs": {
+      "sha256": "5d3dc184f7d5bdc50fc5721d8214fbd64788cef4d69bb7ffade6720210b6c56a",
+      "bytes": 7305
+    },
     "sistemas/editor-de-video/instalacion.json": {
       "sha256": "c3a54dca837d9826966e73abc81dc8642a1c3155f6ac2fdccf3e608a3406fef7",
       "bytes": 797
@@ -958,8 +966,8 @@
       "bytes": 3541
     },
     "sistemas/editor-de-video/programa/.claude/commands/marca.md": {
-      "sha256": "61aa83f8bf733beeb4cf5e0f9f8a9fed9f012194d48ebe25f95b1a2fadc2aabc",
-      "bytes": 2307
+      "sha256": "064a56cbafb8067b5c8254beeb6544aafa487806e61a533aefeceec49e350349",
+      "bytes": 2572
     },
     "sistemas/editor-de-video/programa/.claude/commands/start.md": {
       "sha256": "c325c0610c287776f20e710586ce62ed17f440193ebdf41abcab4750505502f1",
@@ -1294,16 +1302,20 @@
       "bytes": 7935
     },
     "sistemas/editor-de-video/programa/.claude/skills/viralidad/SKILL.md": {
-      "sha256": "66a630eaaaada1c744f05c2aba8a7cd3ef5d6df26f661b85d9b8a464560edfe3",
-      "bytes": 5623
+      "sha256": "b317bdd04946bf07f2e30dcb62d0c90a0c7316c4029696f230d9679528ca4159",
+      "bytes": 7513
     },
     "sistemas/editor-de-video/programa/.claude/skills/viralidad/references/rubrica.md": {
-      "sha256": "9cced8eab9bc6dd91b3dce192fb0347308f9fd8e639cbb9c4c05c3954b41ca7c",
-      "bytes": 5941
+      "sha256": "bf3112bf25db851d9619030210a4f2d682255d10a2e744df16a0f2633bd4a296",
+      "bytes": 6197
+    },
+    "sistemas/editor-de-video/programa/.claude/skills/viralidad/scripts/comparar.mjs": {
+      "sha256": "4c75233ba21826447e77ca926b1ceb6a71b542103f08ca5b2a5dba1df35189c8",
+      "bytes": 9071
     },
     "sistemas/editor-de-video/programa/.claude/skills/viralidad/scripts/medir.mjs": {
-      "sha256": "3dcc05d4635ac6770bac6c6774de2e10b751b85464de871153be39cf8eb9d883",
-      "bytes": 6620
+      "sha256": "78062e49d91458e31153f8b8850beb87493d68b97dc45c7bfe47b09c6062a27d",
+      "bytes": 9309
     },
     "sistemas/editor-de-video/programa/.gitignore": {
       "sha256": "6926dc7920c3e93a1190dd959f0d6e47a4625b31cf0025b8bf20f116e500da72",
@@ -1314,12 +1326,12 @@
       "bytes": 508
     },
     "sistemas/editor-de-video/programa/CLAUDE.md": {
-      "sha256": "b9ff1b8c6d32a49047ff45c67cdfdc3a92eb528a1ac1dcc6c1d09133fca1888a",
-      "bytes": 37495
+      "sha256": "12f8821a107658841019c2b7f8035f32dfa4b44470354f2beca719cd9cf6449f",
+      "bytes": 42060
     },
     "sistemas/editor-de-video/programa/Inspiracion/LEEME.md": {
-      "sha256": "42f9c3530a21dc56566a5f3b6cc33b54ae47657fb94cc59a71c1094a0387906f",
-      "bytes": 370
+      "sha256": "bd0f8dd3b34bf01585f32cbe6b3c26d67a2dcf424a4aec02236587775ef03971",
+      "bytes": 478
     },
     "sistemas/editor-de-video/programa/LEEME-PRIMERO.txt": {
       "sha256": "1a18e2af967a4748e1bf067758e4dc2478dea564897370a9dc142737ad4d17fb",
@@ -1397,9 +1409,21 @@
       "sha256": "3200b14e5beb6c40bf1bdbe905b299d266679ec1b40f8b0c64ee6e79493ca0fa",
       "bytes": 1330446
     },
+    "sistemas/editor-de-video/programa/public/assets/sonidos/clic.wav": {
+      "sha256": "bad5228d550563ce89abe9e2333b35409f9c544c133de7973044a8b4b606984a",
+      "bytes": 5804
+    },
     "sistemas/editor-de-video/programa/public/assets/sonidos/error.wav": {
       "sha256": "2dbb07c4c58be1adf91cc4d9513d0c0a142a82bfce5bda6c41878fdf90f45a1c",
       "bytes": 230502
+    },
+    "sistemas/editor-de-video/programa/public/assets/sonidos/golpe-suave.wav": {
+      "sha256": "7912719b5fee18eb8097aee948b61ac62007ab718539ed17d0a90b04bc8d9f39",
+      "bytes": 48044
+    },
+    "sistemas/editor-de-video/programa/public/assets/sonidos/pop.wav": {
+      "sha256": "b0ce5d509e491ff9ab659e150e457b64807ab8c21109b11fec8bb2f79db39c20",
+      "bytes": 13484
     },
     "sistemas/editor-de-video/programa/public/assets/sonidos/subida.wav": {
       "sha256": "def1f56de2163dd504b7ba670264b4afccfe996c9392074bc66fff7d20703ab2",
@@ -1413,6 +1437,10 @@
       "sha256": "8eb7d694331779a12b13b6864c8550fee633afdd1bf8ad117d07c4543be898a3",
       "bytes": 134478
     },
+    "sistemas/editor-de-video/programa/public/assets/sonidos/whoosh.wav": {
+      "sha256": "5eb0f49ff9327b35835cb7ce04409fb8744553b7bc133015edda8b48e9b0e395",
+      "bytes": 67244
+    },
     "sistemas/editor-de-video/programa/remotion.config.ts": {
       "sha256": "641e30fb6c4b696ff7f2b60c333184538a709eddee7108d3fd484ca0d7d9d5c6",
       "bytes": 221
@@ -1424,6 +1452,10 @@
     "sistemas/editor-de-video/programa/scripts/armar-voz.ts": {
       "sha256": "866c266000f9debcfd3a44acda52b03129875767c28ef4d0223ed7bb5ed385c7",
       "bytes": 12496
+    },
+    "sistemas/editor-de-video/programa/scripts/bajar-inspiracion.mjs": {
+      "sha256": "bb4c4b133ce8c786b3262c30c9bb5187c86a8339f96f91f787fbcae87e8bf47f",
+      "bytes": 8677
     },
     "sistemas/editor-de-video/programa/scripts/batch-render.sh": {
       "sha256": "84d32fef056a8cf63234dcf8361f1363c5ba13b77ea4d9a23002ef839b6850ce",
@@ -1468,6 +1500,10 @@
     "sistemas/editor-de-video/programa/scripts/transcribe.ts": {
       "sha256": "5602544eaa9e32c2157b95ec795f6ff33acc054428313ff212ddd6ca162d774a",
       "bytes": 2936
+    },
+    "sistemas/editor-de-video/programa/scripts/volumen.mjs": {
+      "sha256": "174aedd92c4a6b632f59c4b0cd08c5d3eb0bd4f0529f176254f68d624b2fe7ac",
+      "bytes": 5141
     },
     "sistemas/editor-de-video/programa/scripts/whisper.json": {
       "sha256": "5d429e98bfe83f377fcc393313997a96d0b77c90c6f3aa7296cbf3438a6f8387",
@@ -1532,6 +1568,10 @@
     "sistemas/editor-de-video/programa/src/components/layout/SplitScreen.tsx": {
       "sha256": "e05b82e1b55dcdc3d393f42df6b55c483dc4441d4b1158d5fdf05eaccf97c448",
       "bytes": 1951
+    },
+    "sistemas/editor-de-video/programa/src/components/layout/ZonaSegura.tsx": {
+      "sha256": "e6dcafa9fc8d30d00b80a464cd563caf97f54427114e5d8d17fd718e188de0f8",
+      "bytes": 1388
     },
     "sistemas/editor-de-video/programa/src/components/media/AudioTrack.tsx": {
       "sha256": "9131706cdb7be6076d0decc32f6451c97e57469ea9edaeebd69fc6082a9f5296",
@@ -1602,8 +1642,8 @@
       "bytes": 1674
     },
     "sistemas/editor-de-video/programa/src/components/pantallas/ui.tsx": {
-      "sha256": "cd99f3c2c681153ed09e285524541f67d84704e03e3bc9b2484dd1c6f799c288",
-      "bytes": 10131
+      "sha256": "5788aa701e7140fbbf21452845af12e749f3cc60ac26397f5f912d1798a53e9c",
+      "bytes": 10615
     },
     "sistemas/editor-de-video/programa/src/components/personajes/voxel/Block.tsx": {
       "sha256": "4837a2db9e65a2fb00af78a9ee7029d34b6f6739bce9b96ff72d8dd4240045fe",
@@ -1634,8 +1674,12 @@
       "bytes": 11328
     },
     "sistemas/editor-de-video/programa/src/components/portada/Portada.tsx": {
-      "sha256": "570553d376922333e8f526cfa54d4e527448496899c3d15c0fed1b9cefaabee9",
-      "bytes": 16172
+      "sha256": "116a7564bc6ee90422866fada5ed064f1872c43f03093fa3837098482047a2ec",
+      "bytes": 16517
+    },
+    "sistemas/editor-de-video/programa/src/components/portada/sombra.ts": {
+      "sha256": "ea89d6d19ca84925d2f5ef4c134dd895e152eb82ac16480b52c1e74a2c364ee7",
+      "bytes": 2803
     },
     "sistemas/editor-de-video/programa/src/components/text/AnimatedTitle.tsx": {
       "sha256": "15f50c3f31a2842c98a275125fee3c8c2927ed5d804dbacfc9522a4119c544e0",
@@ -1826,8 +1870,8 @@
       "bytes": 354
     },
     "sistemas/editor-de-video/reparto.json": {
-      "sha256": "f80069524f9c6caeeb60a79d427504ea661f371703f0974ac2253e9e3740540d",
-      "bytes": 2542
+      "sha256": "fede74bfd80e85fa7ad0b26c37224ceb785e74784d9bb528fc4a7d9652dd5757",
+      "bytes": 2590
     },
     "sistemas/editor-de-video/semillas/ADN-de-Marca.md": {
       "sha256": "cb7f49c8b73b4477ecc3d23048cb036372c831fd0123d79006c1a64f9d4ec15f",
@@ -1858,8 +1902,8 @@
       "bytes": 6330
     },
     "sistemas/estratega/oficina/rutinas.mjs": {
-      "sha256": "705d03e838357d33879b1f685a8d73bf1eb97131525cbf5de285ee9cc691695f",
-      "bytes": 10265
+      "sha256": "4d5a7457ff124e19239ce9aea390f9a080964eecfff14d237eb6e32a7501b671",
+      "bytes": 10526
     },
     "sistemas/estratega/programa/.claude/commands/conectar.md": {
       "sha256": "f352f1cf8c555b2ef64682dbd084e62f1f0f7ed207d086d26f5447e26293de9e",
@@ -1870,48 +1914,64 @@
       "bytes": 1787
     },
     "sistemas/estratega/programa/.claude/commands/empezar.md": {
-      "sha256": "96bd27ba4337022373f7467e6e68f2c5ce06ee9feb27a793015c96441e1ed46f",
-      "bytes": 10810
+      "sha256": "304fcab41930bd55a7fe9a3e8b9f7963dddb4acc8e1605eb968dcdee9601b688",
+      "bytes": 15562
+    },
+    "sistemas/estratega/programa/.claude/commands/estrategia.md": {
+      "sha256": "f736464e7d51a14981e94312837cbb6d178cc9bbc5ccccd68472c49dc58edde8",
+      "bytes": 3998
     },
     "sistemas/estratega/programa/.claude/commands/informe.md": {
-      "sha256": "7bcde6674b60b9e5506b7ed9520ed502e6b57b139f630aa08784b06a64f60375",
-      "bytes": 2302
+      "sha256": "c7c76767c210ab177ec6bc1717ee57e93569a81b2898ac715fe8fd2af3e4631b",
+      "bytes": 2789
     },
     "sistemas/estratega/programa/.claude/commands/instalar.md": {
       "sha256": "53b77e2a30ceee08a84175c51784af6649d36e32cd6770cfdc0242b27c1fe64c",
       "bytes": 3933
     },
     "sistemas/estratega/programa/.claude/commands/nueva-marca.md": {
-      "sha256": "4ad6e1e547d9feaf1d104583d966375731be164d7983e9239566c85dc3daf2cb",
-      "bytes": 588
+      "sha256": "69d439fd6ea106f355446daefb159082c999b57db21d2198925802d8991f3979",
+      "bytes": 630
     },
     "sistemas/estratega/programa/.claude/commands/plan-semana.md": {
-      "sha256": "39b1bfe8548a3bbd827f80fff99432bbb7ac421dc0129b331b4263acedccd52d",
-      "bytes": 2273
+      "sha256": "39dee28137d8b81df48d2d1cd46d51ede09c65152f2253d4d87269819f75018e",
+      "bytes": 2813
     },
     "sistemas/estratega/programa/.claude/commands/revisar.md": {
-      "sha256": "9776d8356cdbcea8557032ec593012f775a23f48ab6e7f230acedeb2d43b6c96",
-      "bytes": 6771
+      "sha256": "382c8c2c5d0cb1e076d5edc787d3d959c99137daa8440eb4dd6baa9fed333aa8",
+      "bytes": 10069
+    },
+    "sistemas/estratega/programa/.claude/commands/seguimiento.md": {
+      "sha256": "266139a62cad4a4cc154832eca30943c4ab78e30352578c9749c010294c43ec5",
+      "bytes": 2849
     },
     "sistemas/estratega/programa/.claude/skills/estratega/SKILL.md": {
-      "sha256": "05efcf6b24d6a94924259ae7e9f9157033c0acfaf5cdf2db01406ccbef579a61",
-      "bytes": 10921
+      "sha256": "c675e9050df25ff7f2e5bd086cb81cd3fefdae4e2ff4e7060af41b5f8f7446cd",
+      "bytes": 15437
     },
     "sistemas/estratega/programa/.claude/skills/jurado/SKILL.md": {
       "sha256": "9c0c58ca918c9ffbea48cda6b1a86a84683f889d02d9aba4e91147a44e1492d6",
       "bytes": 6404
     },
     "sistemas/estratega/programa/.claude/skills/leer-instagram/SKILL.md": {
-      "sha256": "93e3fca94da46bccea779916e29e264bbf267ef9f55c03199308ea75a839e618",
-      "bytes": 7856
+      "sha256": "92871b43484c6a570ab0ad84d463a3f705d607ed83f6bb33b52421ea210ef8e0",
+      "bytes": 10742
     },
     "sistemas/estratega/programa/.claude/skills/leer-tiktok-studio/SKILL.md": {
-      "sha256": "ea54f300ddd85ccbb07849e39887b7dc78d3f46a2b3af75a0442d973b5e937e9",
-      "bytes": 7135
+      "sha256": "9b9b103a373a24dea6384a47afeee9e95ae44b134225b0bcc325fbe694b4480d",
+      "bytes": 9581
+    },
+    "sistemas/estratega/programa/.claude/skills/social-media-growth/LICENSE": {
+      "sha256": "05f4aecbaa259385a96709322954a2d7bb413acc77c94e5c13f9b6c246c68ac8",
+      "bytes": 1074
+    },
+    "sistemas/estratega/programa/.claude/skills/social-media-growth/SKILL.md": {
+      "sha256": "db756bbe48f4cfc6add4323bd3c41ec7d0b0b68719efcf72cfe11c6974ffef32",
+      "bytes": 20644
     },
     "sistemas/estratega/programa/CLAUDE.md": {
-      "sha256": "32bc7af1bb316c912dc0e863b8602c8cac3e165b90af6eb1c2e23127c84dad27",
-      "bytes": 6818
+      "sha256": "06e378e9ea7aa2a286478591cc1f1055dc9627845212f8c451e2e092928af238",
+      "bytes": 8027
     },
     "sistemas/estratega/programa/LEEME-PRIMERO.txt": {
       "sha256": "b1af91736582ba0351163ced20cfd005e48a18edeac614e97eeaaf743f506d8f",
@@ -1942,8 +2002,8 @@
       "bytes": 3164
     },
     "sistemas/estratega/programa/instalador/verificar.mjs": {
-      "sha256": "1bcb14aa5820f54c09a556323d2f3c15fa1c984a2c87af5b89e374c7d444d66b",
-      "bytes": 6665
+      "sha256": "1622fb9c1096029853e5b12b2ca9f8f244ea14b0ad1b6fc895d7903e48ffd4b1",
+      "bytes": 9028
     },
     "sistemas/estratega/programa/package-lock.json": {
       "sha256": "27be049ae8b4fea8e856a85d9d4c8ce173c2f295d9d38be60335979cf81439a3",
@@ -1961,6 +2021,10 @@
       "sha256": "b05a7ef5d4bdf6fb7ae0a90e9fe9f1681aa2b9357c486dfaccf78b801e9c8fd3",
       "bytes": 514
     },
+    "sistemas/estratega/programa/plantillas/marca/estrategia.md": {
+      "sha256": "be768053f91bc6c74408363f558616225296e4b5a3f90cd2c6ac266cf1a6cdfb",
+      "bytes": 1159
+    },
     "sistemas/estratega/programa/plantillas/marca/fechas.json": {
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
       "bytes": 3
@@ -1974,12 +2038,12 @@
       "bytes": 521
     },
     "sistemas/estratega/programa/plantillas/rutinas.md": {
-      "sha256": "0825d3c2bae593e710bddad7926f48196c4634c288cdf63c88a77816e846f593",
-      "bytes": 4802
+      "sha256": "9a04c37096b8f63b4023e78dc472352f2b867738f02ade31be19ae798b0f13d0",
+      "bytes": 6730
     },
     "sistemas/estratega/programa/scripts/bitacora.mjs": {
-      "sha256": "af12339037eeada6c44fb9be028cbbe6753be6c2ec749fdd74d6b7fc6dddfb5e",
-      "bytes": 19437
+      "sha256": "62047239870ca67a16fcb02342b7be250dc7e871bcf1a19fdb2d8c3e019440bf",
+      "bytes": 28147
     },
     "sistemas/estratega/programa/scripts/calendario.mjs": {
       "sha256": "13faa0790ceeb97bf9da6777545f5306219ef9ab3dd3d9499147326955a14184",
@@ -1990,16 +2054,16 @@
       "bytes": 11878
     },
     "sistemas/estratega/programa/scripts/herramientas.mjs": {
-      "sha256": "a6378caebae7340177b6d6517031c890f63eeea6c31decd3a2470163ad6732d4",
-      "bytes": 3550
+      "sha256": "5b629f7a7088eb04bf9222a47171a1eed805a1d17185d0e4c17a382e3e160bae",
+      "bytes": 4790
     },
     "sistemas/estratega/programa/scripts/tiktok-publico.mjs": {
-      "sha256": "9c683ed366eb292259282893c875abefdbdf01ed68ea41e78d804703ccb7e38f",
-      "bytes": 5918
+      "sha256": "589385f3dfaed88fb197b17fed1fca623624103d558798bbdbf25c79f067eb42",
+      "bytes": 6707
     },
     "sistemas/estratega/programa/tests/bitacora.test.mjs": {
-      "sha256": "28652e95e178a096464a8255e13d864f6d43146f4f3d049e21605bcfa9bf6432",
-      "bytes": 4986
+      "sha256": "3e81896ed2108c7a02a0dfbb53cc39abf6b6f22c48650656dec3c503bd0bc79a",
+      "bytes": 10522
     },
     "sistemas/estratega/programa/tests/calendario.test.mjs": {
       "sha256": "ebfc729ae6df505e4792775bbc9179f61879b630587cb936f779ec07d1f7b93d",
