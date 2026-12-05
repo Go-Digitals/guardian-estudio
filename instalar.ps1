@@ -3,9 +3,9 @@
 #   irm <direccion>/instalar.ps1 | iex
 #
 # No pide permisos de administrador y no toca el PATH de todo el computador. Todo queda dentro de una carpeta,
-# salvo dos cosas. Tres accesos (se apagan con OFICINA_SIN_ACCESOS): uno en la
-# carpeta Inicio, que arranca Guardian Estudio solo al prender el computador, uno en el Escritorio y otro dentro
-# de la propia carpeta. Y la ruta de
+# salvo dos cosas. Cuatro accesos con su icono (se apagan con OFICINA_SIN_ACCESOS): uno en la
+# carpeta Inicio, que arranca Guardian Estudio solo al prender el computador, y "Guardian Estudio" en el
+# Escritorio, en el menu Inicio y dentro de la propia carpeta. Y la ruta de
 # busqueda de la cuenta (la variable Path del usuario, que Windows guarda en su registro, HKCU\Environment): al
 # final se le agregan las carpetas de sistema\bin de Guardian Estudio, para lo que corre sin la configuracion de una
 # carpeta (se apaga con OFICINA_SIN_RUTA; lo explica PRIVACIDAD.md).
@@ -19,7 +19,7 @@
 #   $env:OFICINA_ORIGEN      = 'https://...'   de donde bajar el paquete: una direccion https o una carpeta
 #   $env:OFICINA_NODE_DE     = 'C:\descargas'  de donde tomar el zip oficial de Node: direccion https o carpeta
 #   $env:OFICINA_SIN_ABRIR   = '1'             no abre Claude al terminar
-#   $env:OFICINA_SIN_ACCESOS = '1'             no crea el inicio automatico con el computador ni el acceso del Escritorio
+#   $env:OFICINA_SIN_ACCESOS = '1'             no crea el inicio automatico con el computador ni los accesos del Escritorio y del menu Inicio
 #   $env:OFICINA_ACCESOS_DIR = 'C:\carpeta'    deja esos accesos en otra carpeta
 #   $env:OFICINA_SIN_MOTOR   = '1'             no arranca el motor al terminar
 #   $env:OFICINA_SIN_NIVEL_2 = '1'             no instala todavia los editores de video y de imagenes
@@ -37,7 +37,7 @@
   $OrigenFijo = 'https://go-digitals.github.io/guardian-estudio'
   $LlavesRaiz = '5OPoZXa38HZuQEXa5COZQLS81XjG+drdb+VMOc1l50M=,N1PAvkh4SWgqGua9pize4z3pGG+zfPKtXJwZlP7FNHs='
   $AutorizacionMinima = '1'
-  $MinimoNumero = '4'
+  $MinimoNumero = '5'
   $Retiradas = ''
   $NodeVersion = '24.22.3'
   $NodeArchivo = 'node-v24.22.3-win-x64.zip'
