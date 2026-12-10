@@ -37,7 +37,7 @@
   $OrigenFijo = 'https://go-digitals.github.io/guardian-estudio'
   $LlavesRaiz = '5OPoZXa38HZuQEXa5COZQLS81XjG+drdb+VMOc1l50M=,N1PAvkh4SWgqGua9pize4z3pGG+zfPKtXJwZlP7FNHs='
   $AutorizacionMinima = '1'
-  $MinimoNumero = '5'
+  $MinimoNumero = '6'
   $Retiradas = ''
   $NodeVersion = '24.22.3'
   $NodeArchivo = 'node-v24.22.3-win-x64.zip'
