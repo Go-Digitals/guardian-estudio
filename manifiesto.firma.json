@@ -1,7 +1,7 @@
 {
   "formato": 1,
   "algoritmo": "ed25519",
-  "firma": "kqOPCXPNYot0Bp3GkVGuckoJbrCuFJg6hxG8WcWXnnwuMoEBVYCJN1auKF7MkSRMMkx6UnWKKWS8TNIbI0ztDQ==",
+  "firma": "mG3gO5dUbrmKL8zMNGSlbz7nlV4Iexzbqvps0WQZyR0FD/z1OJUGer61NEmuOcX31UnduqGnrG9bKPoF1RSkAA==",
   "autorizacion": {
     "texto": "{\"formato\":1,\"tipo\":\"autorizacion\",\"id\":\"publicacion-2026\",\"llave_publicacion\":\"lGalgVsbE01bVK2sgjhT1u5ect+KCkG6sb6Ao7dLfOc=\",\"numero\":1,\"desde\":\"2026-12-02T14:52:53.995Z\",\"vence\":\"2027-12-02T14:52:53.995Z\"}",
     "firma": "M2Ko2KhRIelykmLzQRl/Cbi/B9T9Kq2oxj7wuks8u3gzSvv3z9bCNAP6eL7gk7lyCrslgqNrJBbSe3Hc/NIwBA==",
